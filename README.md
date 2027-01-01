@@ -1,6 +1,6 @@
 # UP PricePulse AI
 
-![UP PricePulse AI Dashboard](assets/dashboard_overview.png)
+![UP PricePulse AI Dashboard](https://raw.githubusercontent.com/saniyasiddiqui0875-commits/UP-PricePulse-AI/main/assets/dashboard_overview.png)
 
 ### An Intelligent Food Price Volatility, Forecasting and Economic Risk Assessment System for Uttar Pradesh
 
