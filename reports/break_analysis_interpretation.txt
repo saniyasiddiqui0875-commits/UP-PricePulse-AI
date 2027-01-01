@@ -1,0 +1,52 @@
+
+STRUCTURAL BREAK ANALYSIS — INTERPRETATION
+
+Dataset:
+Uttar Pradesh Food and Beverages CPI inflation
+Period: January 2015 – December 2025
+
+Breakpoint:
+June 2021
+
+Observations:
+Rural: 117
+Urban: 117
+
+Calendar-aware HAC joint test:
+
+Rural:
+F-statistic = 1.1219
+p-value = 0.329258
+
+Urban:
+F-statistic = 1.0921
+p-value = 0.339019
+
+Interpretation:
+
+The regression estimates positive post-break level
+coefficients and negative post-break trend coefficients
+for both rural and urban inflation.
+
+However, neither the individual coefficients nor the
+joint breakpoint tests are statistically significant
+at the 5% level using calendar-aware HAC standard errors.
+
+The earlier HC3 results suggested statistically
+significant joint breakpoint effects. These findings
+are not robust to adjustments for serial correlation.
+
+Both models exhibit substantial residual
+autocorrelation, as indicated by low Durbin-Watson
+statistics.
+
+Therefore, the analysis does not establish a
+statistically robust structural break in June 2021.
+
+The results should be interpreted as exploratory,
+not causal evidence.
+
+Methodological limitation:
+The analysis excludes the intervening period with
+substantial missing observations. Further robustness
+checks using alternative specifications are required.

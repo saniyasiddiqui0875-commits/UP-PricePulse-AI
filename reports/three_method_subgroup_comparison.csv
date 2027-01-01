@@ -1,0 +1,13 @@
+subgroup,observations,static_shocks,rolling_shocks,robust_shocks,all_three,neither
+Cereals and Products,200,15,30,5,0,164
+Egg,200,15,21,4,1,170
+Fruits,200,8,13,3,3,184
+Meat and Fish,200,15,30,7,2,161
+Milk and Products,200,16,24,0,0,169
+Non-alcoholic Beverages,200,16,34,20,11,161
+Oils and Fats,200,14,31,20,2,164
+"Prepared Meals, Snacks, Sweets etc.",200,12,39,10,5,156
+Pulses and Products,200,1,29,0,0,170
+Spices,200,11,59,8,0,137
+Sugar and Confectionery,200,3,2,1,0,195
+Vegetables,200,6,24,7,3,174

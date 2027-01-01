@@ -1,0 +1,1489 @@
+date,subgroup,Rural,Urban,rural_shock,urban_shock,shock_pattern
+2015-01-01,Cereals and Products,False,False,False,False,Neither
+2015-01-01,Egg,False,False,False,False,Neither
+2015-01-01,Fruits,False,False,False,False,Neither
+2015-01-01,Meat and Fish,False,False,False,False,Neither
+2015-01-01,Milk and Products,False,False,False,False,Neither
+2015-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-01-01,Oils and Fats,False,False,False,False,Neither
+2015-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-01-01,Pulses and Products,False,False,False,False,Neither
+2015-01-01,Spices,False,False,False,False,Neither
+2015-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-01-01,Vegetables,False,False,False,False,Neither
+2015-02-01,Cereals and Products,False,False,False,False,Neither
+2015-02-01,Egg,False,False,False,False,Neither
+2015-02-01,Fruits,False,False,False,False,Neither
+2015-02-01,Meat and Fish,False,False,False,False,Neither
+2015-02-01,Milk and Products,False,False,False,False,Neither
+2015-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-02-01,Oils and Fats,False,False,False,False,Neither
+2015-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-02-01,Pulses and Products,False,False,False,False,Neither
+2015-02-01,Spices,False,False,False,False,Neither
+2015-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-02-01,Vegetables,False,False,False,False,Neither
+2015-03-01,Cereals and Products,False,False,False,False,Neither
+2015-03-01,Egg,False,False,False,False,Neither
+2015-03-01,Fruits,False,False,False,False,Neither
+2015-03-01,Meat and Fish,False,False,False,False,Neither
+2015-03-01,Milk and Products,False,False,False,False,Neither
+2015-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-03-01,Oils and Fats,False,False,False,False,Neither
+2015-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-03-01,Pulses and Products,False,False,False,False,Neither
+2015-03-01,Spices,False,False,False,False,Neither
+2015-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-03-01,Vegetables,False,False,False,False,Neither
+2015-04-01,Cereals and Products,False,False,False,False,Neither
+2015-04-01,Egg,False,False,False,False,Neither
+2015-04-01,Fruits,False,False,False,False,Neither
+2015-04-01,Meat and Fish,False,False,False,False,Neither
+2015-04-01,Milk and Products,False,False,False,False,Neither
+2015-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-04-01,Oils and Fats,False,False,False,False,Neither
+2015-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-04-01,Pulses and Products,False,False,False,False,Neither
+2015-04-01,Spices,False,False,False,False,Neither
+2015-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-04-01,Vegetables,False,False,False,False,Neither
+2015-05-01,Cereals and Products,False,False,False,False,Neither
+2015-05-01,Egg,False,False,False,False,Neither
+2015-05-01,Fruits,False,False,False,False,Neither
+2015-05-01,Meat and Fish,False,False,False,False,Neither
+2015-05-01,Milk and Products,False,False,False,False,Neither
+2015-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-05-01,Oils and Fats,False,False,False,False,Neither
+2015-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-05-01,Pulses and Products,False,False,False,False,Neither
+2015-05-01,Spices,False,False,False,False,Neither
+2015-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-05-01,Vegetables,False,False,False,False,Neither
+2015-06-01,Cereals and Products,False,False,False,False,Neither
+2015-06-01,Egg,False,False,False,False,Neither
+2015-06-01,Fruits,False,False,False,False,Neither
+2015-06-01,Meat and Fish,False,False,False,False,Neither
+2015-06-01,Milk and Products,False,False,False,False,Neither
+2015-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-06-01,Oils and Fats,False,False,False,False,Neither
+2015-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-06-01,Pulses and Products,False,False,False,False,Neither
+2015-06-01,Spices,False,False,False,False,Neither
+2015-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-06-01,Vegetables,False,False,False,False,Neither
+2015-07-01,Cereals and Products,False,False,False,False,Neither
+2015-07-01,Egg,False,False,False,False,Neither
+2015-07-01,Fruits,False,False,False,False,Neither
+2015-07-01,Meat and Fish,False,False,False,False,Neither
+2015-07-01,Milk and Products,False,False,False,False,Neither
+2015-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-07-01,Oils and Fats,False,False,False,False,Neither
+2015-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-07-01,Pulses and Products,False,False,False,False,Neither
+2015-07-01,Spices,False,False,False,False,Neither
+2015-07-01,Sugar and Confectionery,False,True,False,True,Urban only
+2015-07-01,Vegetables,False,False,False,False,Neither
+2015-08-01,Cereals and Products,False,False,False,False,Neither
+2015-08-01,Egg,False,False,False,False,Neither
+2015-08-01,Fruits,False,False,False,False,Neither
+2015-08-01,Meat and Fish,False,False,False,False,Neither
+2015-08-01,Milk and Products,False,False,False,False,Neither
+2015-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-08-01,Oils and Fats,False,False,False,False,Neither
+2015-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-08-01,Pulses and Products,False,False,False,False,Neither
+2015-08-01,Spices,False,False,False,False,Neither
+2015-08-01,Sugar and Confectionery,False,True,False,True,Urban only
+2015-08-01,Vegetables,False,False,False,False,Neither
+2015-09-01,Cereals and Products,False,False,False,False,Neither
+2015-09-01,Egg,False,False,False,False,Neither
+2015-09-01,Fruits,False,False,False,False,Neither
+2015-09-01,Meat and Fish,False,False,False,False,Neither
+2015-09-01,Milk and Products,False,False,False,False,Neither
+2015-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-09-01,Oils and Fats,False,False,False,False,Neither
+2015-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-09-01,Pulses and Products,False,False,False,False,Neither
+2015-09-01,Spices,False,False,False,False,Neither
+2015-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-09-01,Vegetables,False,False,False,False,Neither
+2015-10-01,Cereals and Products,False,False,False,False,Neither
+2015-10-01,Egg,False,False,False,False,Neither
+2015-10-01,Fruits,False,False,False,False,Neither
+2015-10-01,Meat and Fish,False,False,False,False,Neither
+2015-10-01,Milk and Products,False,False,False,False,Neither
+2015-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-10-01,Oils and Fats,False,False,False,False,Neither
+2015-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-10-01,Pulses and Products,True,True,True,True,Both sectors
+2015-10-01,Spices,False,False,False,False,Neither
+2015-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-10-01,Vegetables,False,False,False,False,Neither
+2015-11-01,Cereals and Products,False,False,False,False,Neither
+2015-11-01,Egg,False,False,False,False,Neither
+2015-11-01,Fruits,False,False,False,False,Neither
+2015-11-01,Meat and Fish,False,False,False,False,Neither
+2015-11-01,Milk and Products,False,False,False,False,Neither
+2015-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-11-01,Oils and Fats,False,False,False,False,Neither
+2015-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-11-01,Pulses and Products,True,True,True,True,Both sectors
+2015-11-01,Spices,False,False,False,False,Neither
+2015-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-11-01,Vegetables,False,False,False,False,Neither
+2015-12-01,Cereals and Products,False,False,False,False,Neither
+2015-12-01,Egg,False,False,False,False,Neither
+2015-12-01,Fruits,False,False,False,False,Neither
+2015-12-01,Meat and Fish,False,False,False,False,Neither
+2015-12-01,Milk and Products,False,False,False,False,Neither
+2015-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2015-12-01,Oils and Fats,False,False,False,False,Neither
+2015-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2015-12-01,Pulses and Products,True,True,True,True,Both sectors
+2015-12-01,Spices,False,False,False,False,Neither
+2015-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2015-12-01,Vegetables,False,False,False,False,Neither
+2016-01-01,Cereals and Products,False,False,False,False,Neither
+2016-01-01,Egg,False,False,False,False,Neither
+2016-01-01,Fruits,False,False,False,False,Neither
+2016-01-01,Meat and Fish,False,False,False,False,Neither
+2016-01-01,Milk and Products,False,False,False,False,Neither
+2016-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-01-01,Oils and Fats,False,False,False,False,Neither
+2016-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-01-01,Pulses and Products,True,True,True,True,Both sectors
+2016-01-01,Spices,False,False,False,False,Neither
+2016-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2016-01-01,Vegetables,False,False,False,False,Neither
+2016-02-01,Cereals and Products,False,False,False,False,Neither
+2016-02-01,Egg,False,False,False,False,Neither
+2016-02-01,Fruits,False,False,False,False,Neither
+2016-02-01,Meat and Fish,False,False,False,False,Neither
+2016-02-01,Milk and Products,False,False,False,False,Neither
+2016-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-02-01,Oils and Fats,False,False,False,False,Neither
+2016-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-02-01,Pulses and Products,True,False,True,False,Rural only
+2016-02-01,Spices,False,False,False,False,Neither
+2016-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2016-02-01,Vegetables,False,False,False,False,Neither
+2016-03-01,Cereals and Products,False,False,False,False,Neither
+2016-03-01,Egg,False,False,False,False,Neither
+2016-03-01,Fruits,False,False,False,False,Neither
+2016-03-01,Meat and Fish,False,False,False,False,Neither
+2016-03-01,Milk and Products,False,False,False,False,Neither
+2016-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-03-01,Oils and Fats,False,False,False,False,Neither
+2016-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-03-01,Pulses and Products,True,False,True,False,Rural only
+2016-03-01,Spices,False,False,False,False,Neither
+2016-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2016-03-01,Vegetables,False,False,False,False,Neither
+2016-04-01,Cereals and Products,False,False,False,False,Neither
+2016-04-01,Egg,False,False,False,False,Neither
+2016-04-01,Fruits,False,False,False,False,Neither
+2016-04-01,Meat and Fish,False,False,False,False,Neither
+2016-04-01,Milk and Products,False,False,False,False,Neither
+2016-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-04-01,Oils and Fats,False,False,False,False,Neither
+2016-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-04-01,Pulses and Products,True,False,True,False,Rural only
+2016-04-01,Spices,False,False,False,False,Neither
+2016-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2016-04-01,Vegetables,False,False,False,False,Neither
+2016-05-01,Cereals and Products,False,False,False,False,Neither
+2016-05-01,Egg,False,False,False,False,Neither
+2016-05-01,Fruits,False,False,False,False,Neither
+2016-05-01,Meat and Fish,False,False,False,False,Neither
+2016-05-01,Milk and Products,False,False,False,False,Neither
+2016-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-05-01,Oils and Fats,False,False,False,False,Neither
+2016-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-05-01,Pulses and Products,True,False,True,False,Rural only
+2016-05-01,Spices,False,False,False,False,Neither
+2016-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2016-05-01,Vegetables,False,False,False,False,Neither
+2016-06-01,Cereals and Products,False,False,False,False,Neither
+2016-06-01,Egg,False,False,False,False,Neither
+2016-06-01,Fruits,False,False,False,False,Neither
+2016-06-01,Meat and Fish,False,False,False,False,Neither
+2016-06-01,Milk and Products,False,False,False,False,Neither
+2016-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-06-01,Oils and Fats,False,False,False,False,Neither
+2016-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-06-01,Pulses and Products,False,False,False,False,Neither
+2016-06-01,Spices,False,False,False,False,Neither
+2016-06-01,Sugar and Confectionery,False,True,False,True,Urban only
+2016-06-01,Vegetables,False,False,False,False,Neither
+2016-07-01,Cereals and Products,False,False,False,False,Neither
+2016-07-01,Egg,False,False,False,False,Neither
+2016-07-01,Fruits,False,False,False,False,Neither
+2016-07-01,Meat and Fish,False,False,False,False,Neither
+2016-07-01,Milk and Products,False,False,False,False,Neither
+2016-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-07-01,Oils and Fats,False,False,False,False,Neither
+2016-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-07-01,Pulses and Products,False,False,False,False,Neither
+2016-07-01,Spices,False,False,False,False,Neither
+2016-07-01,Sugar and Confectionery,False,True,False,True,Urban only
+2016-07-01,Vegetables,False,False,False,False,Neither
+2016-08-01,Cereals and Products,False,False,False,False,Neither
+2016-08-01,Egg,False,False,False,False,Neither
+2016-08-01,Fruits,False,False,False,False,Neither
+2016-08-01,Meat and Fish,False,False,False,False,Neither
+2016-08-01,Milk and Products,False,False,False,False,Neither
+2016-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-08-01,Oils and Fats,False,False,False,False,Neither
+2016-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-08-01,Pulses and Products,False,False,False,False,Neither
+2016-08-01,Spices,False,False,False,False,Neither
+2016-08-01,Sugar and Confectionery,True,True,True,True,Both sectors
+2016-08-01,Vegetables,False,False,False,False,Neither
+2016-09-01,Cereals and Products,False,False,False,False,Neither
+2016-09-01,Egg,False,False,False,False,Neither
+2016-09-01,Fruits,False,False,False,False,Neither
+2016-09-01,Meat and Fish,False,False,False,False,Neither
+2016-09-01,Milk and Products,False,False,False,False,Neither
+2016-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-09-01,Oils and Fats,False,False,False,False,Neither
+2016-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-09-01,Pulses and Products,False,False,False,False,Neither
+2016-09-01,Spices,False,False,False,False,Neither
+2016-09-01,Sugar and Confectionery,True,True,True,True,Both sectors
+2016-09-01,Vegetables,False,False,False,False,Neither
+2016-10-01,Cereals and Products,False,False,False,False,Neither
+2016-10-01,Egg,False,False,False,False,Neither
+2016-10-01,Fruits,False,False,False,False,Neither
+2016-10-01,Meat and Fish,False,False,False,False,Neither
+2016-10-01,Milk and Products,False,False,False,False,Neither
+2016-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-10-01,Oils and Fats,False,False,False,False,Neither
+2016-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-10-01,Pulses and Products,False,False,False,False,Neither
+2016-10-01,Spices,False,False,False,False,Neither
+2016-10-01,Sugar and Confectionery,True,True,True,True,Both sectors
+2016-10-01,Vegetables,False,False,False,False,Neither
+2016-11-01,Cereals and Products,False,False,False,False,Neither
+2016-11-01,Egg,False,False,False,False,Neither
+2016-11-01,Fruits,False,False,False,False,Neither
+2016-11-01,Meat and Fish,False,False,False,False,Neither
+2016-11-01,Milk and Products,False,False,False,False,Neither
+2016-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-11-01,Oils and Fats,False,False,False,False,Neither
+2016-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-11-01,Pulses and Products,False,False,False,False,Neither
+2016-11-01,Spices,False,False,False,False,Neither
+2016-11-01,Sugar and Confectionery,True,True,True,True,Both sectors
+2016-11-01,Vegetables,False,False,False,False,Neither
+2016-12-01,Cereals and Products,False,False,False,False,Neither
+2016-12-01,Egg,False,False,False,False,Neither
+2016-12-01,Fruits,False,False,False,False,Neither
+2016-12-01,Meat and Fish,False,False,False,False,Neither
+2016-12-01,Milk and Products,False,False,False,False,Neither
+2016-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2016-12-01,Oils and Fats,False,False,False,False,Neither
+2016-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2016-12-01,Pulses and Products,False,False,False,False,Neither
+2016-12-01,Spices,False,False,False,False,Neither
+2016-12-01,Sugar and Confectionery,True,True,True,True,Both sectors
+2016-12-01,Vegetables,False,False,False,False,Neither
+2017-01-01,Cereals and Products,False,False,False,False,Neither
+2017-01-01,Egg,False,False,False,False,Neither
+2017-01-01,Fruits,False,False,False,False,Neither
+2017-01-01,Meat and Fish,False,False,False,False,Neither
+2017-01-01,Milk and Products,False,False,False,False,Neither
+2017-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-01-01,Oils and Fats,False,False,False,False,Neither
+2017-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-01-01,Pulses and Products,False,False,False,False,Neither
+2017-01-01,Spices,False,False,False,False,Neither
+2017-01-01,Sugar and Confectionery,True,False,True,False,Rural only
+2017-01-01,Vegetables,False,False,False,False,Neither
+2017-02-01,Cereals and Products,False,False,False,False,Neither
+2017-02-01,Egg,False,False,False,False,Neither
+2017-02-01,Fruits,False,False,False,False,Neither
+2017-02-01,Meat and Fish,False,False,False,False,Neither
+2017-02-01,Milk and Products,False,False,False,False,Neither
+2017-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-02-01,Oils and Fats,False,False,False,False,Neither
+2017-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-02-01,Pulses and Products,False,False,False,False,Neither
+2017-02-01,Spices,False,False,False,False,Neither
+2017-02-01,Sugar and Confectionery,True,False,True,False,Rural only
+2017-02-01,Vegetables,False,False,False,False,Neither
+2017-03-01,Cereals and Products,False,False,False,False,Neither
+2017-03-01,Egg,False,False,False,False,Neither
+2017-03-01,Fruits,False,False,False,False,Neither
+2017-03-01,Meat and Fish,False,False,False,False,Neither
+2017-03-01,Milk and Products,False,False,False,False,Neither
+2017-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-03-01,Oils and Fats,False,False,False,False,Neither
+2017-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-03-01,Pulses and Products,False,False,False,False,Neither
+2017-03-01,Spices,False,False,False,False,Neither
+2017-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-03-01,Vegetables,False,False,False,False,Neither
+2017-04-01,Cereals and Products,False,False,False,False,Neither
+2017-04-01,Egg,False,False,False,False,Neither
+2017-04-01,Fruits,False,False,False,False,Neither
+2017-04-01,Meat and Fish,False,False,False,False,Neither
+2017-04-01,Milk and Products,False,False,False,False,Neither
+2017-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-04-01,Oils and Fats,False,False,False,False,Neither
+2017-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-04-01,Pulses and Products,False,False,False,False,Neither
+2017-04-01,Spices,False,False,False,False,Neither
+2017-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-04-01,Vegetables,False,False,False,False,Neither
+2017-05-01,Cereals and Products,False,False,False,False,Neither
+2017-05-01,Egg,False,False,False,False,Neither
+2017-05-01,Fruits,False,False,False,False,Neither
+2017-05-01,Meat and Fish,False,False,False,False,Neither
+2017-05-01,Milk and Products,False,False,False,False,Neither
+2017-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-05-01,Oils and Fats,False,False,False,False,Neither
+2017-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-05-01,Pulses and Products,False,False,False,False,Neither
+2017-05-01,Spices,False,False,False,False,Neither
+2017-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-05-01,Vegetables,False,False,False,False,Neither
+2017-06-01,Cereals and Products,False,False,False,False,Neither
+2017-06-01,Egg,False,False,False,False,Neither
+2017-06-01,Fruits,False,False,False,False,Neither
+2017-06-01,Meat and Fish,False,False,False,False,Neither
+2017-06-01,Milk and Products,False,False,False,False,Neither
+2017-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-06-01,Oils and Fats,False,False,False,False,Neither
+2017-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-06-01,Pulses and Products,False,False,False,False,Neither
+2017-06-01,Spices,False,False,False,False,Neither
+2017-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-06-01,Vegetables,False,False,False,False,Neither
+2017-07-01,Cereals and Products,False,False,False,False,Neither
+2017-07-01,Egg,False,False,False,False,Neither
+2017-07-01,Fruits,False,False,False,False,Neither
+2017-07-01,Meat and Fish,False,False,False,False,Neither
+2017-07-01,Milk and Products,False,False,False,False,Neither
+2017-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-07-01,Oils and Fats,False,False,False,False,Neither
+2017-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-07-01,Pulses and Products,False,True,False,True,Urban only
+2017-07-01,Spices,False,False,False,False,Neither
+2017-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-07-01,Vegetables,False,False,False,False,Neither
+2017-08-01,Cereals and Products,False,False,False,False,Neither
+2017-08-01,Egg,False,False,False,False,Neither
+2017-08-01,Fruits,False,False,False,False,Neither
+2017-08-01,Meat and Fish,False,False,False,False,Neither
+2017-08-01,Milk and Products,False,False,False,False,Neither
+2017-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-08-01,Oils and Fats,False,False,False,False,Neither
+2017-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-08-01,Pulses and Products,False,False,False,False,Neither
+2017-08-01,Spices,False,False,False,False,Neither
+2017-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-08-01,Vegetables,False,False,False,False,Neither
+2017-09-01,Cereals and Products,False,False,False,False,Neither
+2017-09-01,Egg,False,False,False,False,Neither
+2017-09-01,Fruits,False,False,False,False,Neither
+2017-09-01,Meat and Fish,False,False,False,False,Neither
+2017-09-01,Milk and Products,False,False,False,False,Neither
+2017-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-09-01,Oils and Fats,False,False,False,False,Neither
+2017-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-09-01,Pulses and Products,False,False,False,False,Neither
+2017-09-01,Spices,False,False,False,False,Neither
+2017-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-09-01,Vegetables,False,False,False,False,Neither
+2017-10-01,Cereals and Products,False,False,False,False,Neither
+2017-10-01,Egg,False,False,False,False,Neither
+2017-10-01,Fruits,False,False,False,False,Neither
+2017-10-01,Meat and Fish,False,False,False,False,Neither
+2017-10-01,Milk and Products,False,False,False,False,Neither
+2017-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-10-01,Oils and Fats,False,False,False,False,Neither
+2017-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-10-01,Pulses and Products,False,False,False,False,Neither
+2017-10-01,Spices,False,False,False,False,Neither
+2017-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-10-01,Vegetables,False,False,False,False,Neither
+2017-11-01,Cereals and Products,False,False,False,False,Neither
+2017-11-01,Egg,False,False,False,False,Neither
+2017-11-01,Fruits,False,False,False,False,Neither
+2017-11-01,Meat and Fish,False,False,False,False,Neither
+2017-11-01,Milk and Products,False,False,False,False,Neither
+2017-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-11-01,Oils and Fats,False,False,False,False,Neither
+2017-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-11-01,Pulses and Products,False,False,False,False,Neither
+2017-11-01,Spices,False,False,False,False,Neither
+2017-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-11-01,Vegetables,False,False,False,False,Neither
+2017-12-01,Cereals and Products,False,False,False,False,Neither
+2017-12-01,Egg,False,False,False,False,Neither
+2017-12-01,Fruits,False,False,False,False,Neither
+2017-12-01,Meat and Fish,False,False,False,False,Neither
+2017-12-01,Milk and Products,False,False,False,False,Neither
+2017-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2017-12-01,Oils and Fats,False,False,False,False,Neither
+2017-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2017-12-01,Pulses and Products,False,False,False,False,Neither
+2017-12-01,Spices,False,False,False,False,Neither
+2017-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2017-12-01,Vegetables,False,False,False,False,Neither
+2018-01-01,Cereals and Products,False,False,False,False,Neither
+2018-01-01,Egg,False,False,False,False,Neither
+2018-01-01,Fruits,False,False,False,False,Neither
+2018-01-01,Meat and Fish,False,False,False,False,Neither
+2018-01-01,Milk and Products,False,False,False,False,Neither
+2018-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-01-01,Oils and Fats,False,False,False,False,Neither
+2018-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-01-01,Pulses and Products,False,False,False,False,Neither
+2018-01-01,Spices,False,False,False,False,Neither
+2018-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-01-01,Vegetables,False,False,False,False,Neither
+2018-02-01,Cereals and Products,False,False,False,False,Neither
+2018-02-01,Egg,False,False,False,False,Neither
+2018-02-01,Fruits,False,False,False,False,Neither
+2018-02-01,Meat and Fish,False,False,False,False,Neither
+2018-02-01,Milk and Products,False,False,False,False,Neither
+2018-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-02-01,Oils and Fats,False,False,False,False,Neither
+2018-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-02-01,Pulses and Products,False,False,False,False,Neither
+2018-02-01,Spices,False,False,False,False,Neither
+2018-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-02-01,Vegetables,False,False,False,False,Neither
+2018-03-01,Cereals and Products,False,False,False,False,Neither
+2018-03-01,Egg,False,False,False,False,Neither
+2018-03-01,Fruits,False,False,False,False,Neither
+2018-03-01,Meat and Fish,False,False,False,False,Neither
+2018-03-01,Milk and Products,False,False,False,False,Neither
+2018-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-03-01,Oils and Fats,False,False,False,False,Neither
+2018-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-03-01,Pulses and Products,False,False,False,False,Neither
+2018-03-01,Spices,False,False,False,False,Neither
+2018-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-03-01,Vegetables,False,False,False,False,Neither
+2018-04-01,Cereals and Products,False,False,False,False,Neither
+2018-04-01,Egg,False,False,False,False,Neither
+2018-04-01,Fruits,False,False,False,False,Neither
+2018-04-01,Meat and Fish,False,False,False,False,Neither
+2018-04-01,Milk and Products,False,False,False,False,Neither
+2018-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-04-01,Oils and Fats,False,False,False,False,Neither
+2018-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-04-01,Pulses and Products,False,False,False,False,Neither
+2018-04-01,Spices,False,False,False,False,Neither
+2018-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-04-01,Vegetables,False,False,False,False,Neither
+2018-05-01,Cereals and Products,False,False,False,False,Neither
+2018-05-01,Egg,False,False,False,False,Neither
+2018-05-01,Fruits,False,False,False,False,Neither
+2018-05-01,Meat and Fish,False,False,False,False,Neither
+2018-05-01,Milk and Products,False,False,False,False,Neither
+2018-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-05-01,Oils and Fats,False,False,False,False,Neither
+2018-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-05-01,Pulses and Products,False,False,False,False,Neither
+2018-05-01,Spices,False,False,False,False,Neither
+2018-05-01,Sugar and Confectionery,False,True,False,True,Urban only
+2018-05-01,Vegetables,False,False,False,False,Neither
+2018-06-01,Cereals and Products,False,False,False,False,Neither
+2018-06-01,Egg,False,False,False,False,Neither
+2018-06-01,Fruits,False,False,False,False,Neither
+2018-06-01,Meat and Fish,False,False,False,False,Neither
+2018-06-01,Milk and Products,False,False,False,False,Neither
+2018-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-06-01,Oils and Fats,False,False,False,False,Neither
+2018-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-06-01,Pulses and Products,False,False,False,False,Neither
+2018-06-01,Spices,False,False,False,False,Neither
+2018-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-06-01,Vegetables,False,False,False,False,Neither
+2018-07-01,Cereals and Products,False,False,False,False,Neither
+2018-07-01,Egg,False,False,False,False,Neither
+2018-07-01,Fruits,False,False,False,False,Neither
+2018-07-01,Meat and Fish,False,False,False,False,Neither
+2018-07-01,Milk and Products,False,False,False,False,Neither
+2018-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-07-01,Oils and Fats,False,False,False,False,Neither
+2018-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-07-01,Pulses and Products,False,False,False,False,Neither
+2018-07-01,Spices,False,False,False,False,Neither
+2018-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-07-01,Vegetables,False,False,False,False,Neither
+2018-08-01,Cereals and Products,False,False,False,False,Neither
+2018-08-01,Egg,False,False,False,False,Neither
+2018-08-01,Fruits,False,False,False,False,Neither
+2018-08-01,Meat and Fish,False,False,False,False,Neither
+2018-08-01,Milk and Products,False,False,False,False,Neither
+2018-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-08-01,Oils and Fats,False,False,False,False,Neither
+2018-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-08-01,Pulses and Products,False,False,False,False,Neither
+2018-08-01,Spices,False,False,False,False,Neither
+2018-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-08-01,Vegetables,False,False,False,False,Neither
+2018-09-01,Cereals and Products,False,False,False,False,Neither
+2018-09-01,Egg,False,False,False,False,Neither
+2018-09-01,Fruits,False,False,False,False,Neither
+2018-09-01,Meat and Fish,False,False,False,False,Neither
+2018-09-01,Milk and Products,False,False,False,False,Neither
+2018-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-09-01,Oils and Fats,False,False,False,False,Neither
+2018-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-09-01,Pulses and Products,False,False,False,False,Neither
+2018-09-01,Spices,False,False,False,False,Neither
+2018-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-09-01,Vegetables,False,False,False,False,Neither
+2018-10-01,Cereals and Products,False,False,False,False,Neither
+2018-10-01,Egg,False,False,False,False,Neither
+2018-10-01,Fruits,False,False,False,False,Neither
+2018-10-01,Meat and Fish,False,True,False,True,Urban only
+2018-10-01,Milk and Products,False,False,False,False,Neither
+2018-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-10-01,Oils and Fats,False,False,False,False,Neither
+2018-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-10-01,Pulses and Products,False,False,False,False,Neither
+2018-10-01,Spices,False,False,False,False,Neither
+2018-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-10-01,Vegetables,False,False,False,False,Neither
+2018-11-01,Cereals and Products,False,False,False,False,Neither
+2018-11-01,Egg,False,False,False,False,Neither
+2018-11-01,Fruits,False,False,False,False,Neither
+2018-11-01,Meat and Fish,False,True,False,True,Urban only
+2018-11-01,Milk and Products,False,False,False,False,Neither
+2018-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-11-01,Oils and Fats,False,False,False,False,Neither
+2018-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-11-01,Pulses and Products,False,False,False,False,Neither
+2018-11-01,Spices,False,False,False,False,Neither
+2018-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-11-01,Vegetables,False,False,False,False,Neither
+2018-12-01,Cereals and Products,False,False,False,False,Neither
+2018-12-01,Egg,False,True,False,True,Urban only
+2018-12-01,Fruits,False,False,False,False,Neither
+2018-12-01,Meat and Fish,False,False,False,False,Neither
+2018-12-01,Milk and Products,False,False,False,False,Neither
+2018-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2018-12-01,Oils and Fats,False,False,False,False,Neither
+2018-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2018-12-01,Pulses and Products,False,False,False,False,Neither
+2018-12-01,Spices,False,False,False,False,Neither
+2018-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2018-12-01,Vegetables,False,False,False,False,Neither
+2019-01-01,Cereals and Products,False,False,False,False,Neither
+2019-01-01,Egg,False,False,False,False,Neither
+2019-01-01,Fruits,False,False,False,False,Neither
+2019-01-01,Meat and Fish,False,False,False,False,Neither
+2019-01-01,Milk and Products,False,False,False,False,Neither
+2019-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-01-01,Oils and Fats,False,False,False,False,Neither
+2019-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-01-01,Pulses and Products,False,False,False,False,Neither
+2019-01-01,Spices,False,False,False,False,Neither
+2019-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-01-01,Vegetables,False,False,False,False,Neither
+2019-02-01,Cereals and Products,False,False,False,False,Neither
+2019-02-01,Egg,False,False,False,False,Neither
+2019-02-01,Fruits,False,False,False,False,Neither
+2019-02-01,Meat and Fish,False,False,False,False,Neither
+2019-02-01,Milk and Products,False,False,False,False,Neither
+2019-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-02-01,Oils and Fats,False,False,False,False,Neither
+2019-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-02-01,Pulses and Products,False,False,False,False,Neither
+2019-02-01,Spices,False,False,False,False,Neither
+2019-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-02-01,Vegetables,False,False,False,False,Neither
+2019-03-01,Cereals and Products,False,False,False,False,Neither
+2019-03-01,Egg,False,False,False,False,Neither
+2019-03-01,Fruits,False,False,False,False,Neither
+2019-03-01,Meat and Fish,False,False,False,False,Neither
+2019-03-01,Milk and Products,False,False,False,False,Neither
+2019-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-03-01,Oils and Fats,False,False,False,False,Neither
+2019-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-03-01,Pulses and Products,False,False,False,False,Neither
+2019-03-01,Spices,False,False,False,False,Neither
+2019-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-03-01,Vegetables,False,False,False,False,Neither
+2019-04-01,Cereals and Products,False,False,False,False,Neither
+2019-04-01,Egg,False,False,False,False,Neither
+2019-04-01,Fruits,False,False,False,False,Neither
+2019-04-01,Meat and Fish,False,False,False,False,Neither
+2019-04-01,Milk and Products,False,False,False,False,Neither
+2019-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-04-01,Oils and Fats,False,False,False,False,Neither
+2019-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-04-01,Pulses and Products,False,False,False,False,Neither
+2019-04-01,Spices,False,False,False,False,Neither
+2019-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-04-01,Vegetables,False,False,False,False,Neither
+2019-05-01,Cereals and Products,False,False,False,False,Neither
+2019-05-01,Egg,False,False,False,False,Neither
+2019-05-01,Fruits,False,False,False,False,Neither
+2019-05-01,Meat and Fish,False,False,False,False,Neither
+2019-05-01,Milk and Products,False,False,False,False,Neither
+2019-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-05-01,Oils and Fats,False,False,False,False,Neither
+2019-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-05-01,Pulses and Products,False,False,False,False,Neither
+2019-05-01,Spices,False,False,False,False,Neither
+2019-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-05-01,Vegetables,False,False,False,False,Neither
+2019-06-01,Cereals and Products,False,False,False,False,Neither
+2019-06-01,Egg,False,False,False,False,Neither
+2019-06-01,Fruits,False,False,False,False,Neither
+2019-06-01,Meat and Fish,False,False,False,False,Neither
+2019-06-01,Milk and Products,False,False,False,False,Neither
+2019-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-06-01,Oils and Fats,False,False,False,False,Neither
+2019-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-06-01,Pulses and Products,False,False,False,False,Neither
+2019-06-01,Spices,False,False,False,False,Neither
+2019-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-06-01,Vegetables,False,False,False,False,Neither
+2019-07-01,Cereals and Products,False,False,False,False,Neither
+2019-07-01,Egg,False,False,False,False,Neither
+2019-07-01,Fruits,False,False,False,False,Neither
+2019-07-01,Meat and Fish,False,False,False,False,Neither
+2019-07-01,Milk and Products,False,False,False,False,Neither
+2019-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-07-01,Oils and Fats,False,False,False,False,Neither
+2019-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-07-01,Pulses and Products,False,False,False,False,Neither
+2019-07-01,Spices,False,False,False,False,Neither
+2019-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-07-01,Vegetables,False,False,False,False,Neither
+2019-08-01,Cereals and Products,False,False,False,False,Neither
+2019-08-01,Egg,False,False,False,False,Neither
+2019-08-01,Fruits,False,False,False,False,Neither
+2019-08-01,Meat and Fish,False,False,False,False,Neither
+2019-08-01,Milk and Products,False,False,False,False,Neither
+2019-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-08-01,Oils and Fats,False,False,False,False,Neither
+2019-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-08-01,Pulses and Products,False,False,False,False,Neither
+2019-08-01,Spices,False,False,False,False,Neither
+2019-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-08-01,Vegetables,False,False,False,False,Neither
+2019-09-01,Cereals and Products,False,False,False,False,Neither
+2019-09-01,Egg,False,False,False,False,Neither
+2019-09-01,Fruits,False,False,False,False,Neither
+2019-09-01,Meat and Fish,False,False,False,False,Neither
+2019-09-01,Milk and Products,False,False,False,False,Neither
+2019-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-09-01,Oils and Fats,False,False,False,False,Neither
+2019-09-01,"Prepared Meals, Snacks, Sweets etc.",True,False,True,False,Rural only
+2019-09-01,Pulses and Products,False,False,False,False,Neither
+2019-09-01,Spices,False,False,False,False,Neither
+2019-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-09-01,Vegetables,False,False,False,False,Neither
+2019-10-01,Cereals and Products,False,False,False,False,Neither
+2019-10-01,Egg,False,False,False,False,Neither
+2019-10-01,Fruits,False,False,False,False,Neither
+2019-10-01,Meat and Fish,False,False,False,False,Neither
+2019-10-01,Milk and Products,False,False,False,False,Neither
+2019-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-10-01,Oils and Fats,False,False,False,False,Neither
+2019-10-01,"Prepared Meals, Snacks, Sweets etc.",True,False,True,False,Rural only
+2019-10-01,Pulses and Products,False,False,False,False,Neither
+2019-10-01,Spices,False,False,False,False,Neither
+2019-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-10-01,Vegetables,False,False,False,False,Neither
+2019-11-01,Cereals and Products,False,False,False,False,Neither
+2019-11-01,Egg,False,False,False,False,Neither
+2019-11-01,Fruits,False,False,False,False,Neither
+2019-11-01,Meat and Fish,False,False,False,False,Neither
+2019-11-01,Milk and Products,False,False,False,False,Neither
+2019-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-11-01,Oils and Fats,False,False,False,False,Neither
+2019-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-11-01,Pulses and Products,False,False,False,False,Neither
+2019-11-01,Spices,False,False,False,False,Neither
+2019-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-11-01,Vegetables,False,False,False,False,Neither
+2019-12-01,Cereals and Products,False,False,False,False,Neither
+2019-12-01,Egg,False,False,False,False,Neither
+2019-12-01,Fruits,False,False,False,False,Neither
+2019-12-01,Meat and Fish,False,False,False,False,Neither
+2019-12-01,Milk and Products,False,False,False,False,Neither
+2019-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2019-12-01,Oils and Fats,False,False,False,False,Neither
+2019-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2019-12-01,Pulses and Products,False,False,False,False,Neither
+2019-12-01,Spices,False,False,False,False,Neither
+2019-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2019-12-01,Vegetables,True,True,True,True,Both sectors
+2020-01-01,Cereals and Products,False,False,False,False,Neither
+2020-01-01,Egg,False,False,False,False,Neither
+2020-01-01,Fruits,False,False,False,False,Neither
+2020-01-01,Meat and Fish,False,False,False,False,Neither
+2020-01-01,Milk and Products,False,False,False,False,Neither
+2020-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2020-01-01,Oils and Fats,False,False,False,False,Neither
+2020-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2020-01-01,Pulses and Products,False,False,False,False,Neither
+2020-01-01,Spices,False,False,False,False,Neither
+2020-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2020-01-01,Vegetables,True,True,True,True,Both sectors
+2020-02-01,Cereals and Products,False,False,False,False,Neither
+2020-02-01,Egg,False,False,False,False,Neither
+2020-02-01,Fruits,False,False,False,False,Neither
+2020-02-01,Meat and Fish,False,False,False,False,Neither
+2020-02-01,Milk and Products,False,False,False,False,Neither
+2020-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2020-02-01,Oils and Fats,False,False,False,False,Neither
+2020-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2020-02-01,Pulses and Products,False,False,False,False,Neither
+2020-02-01,Spices,False,False,False,False,Neither
+2020-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2020-02-01,Vegetables,False,True,False,True,Urban only
+2020-08-01,Cereals and Products,False,False,False,False,Neither
+2020-08-01,Egg,False,False,False,False,Neither
+2020-08-01,Fruits,False,False,False,False,Neither
+2020-08-01,Meat and Fish,False,True,False,True,Urban only
+2020-08-01,Milk and Products,False,False,False,False,Neither
+2020-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2020-08-01,Oils and Fats,False,False,False,False,Neither
+2020-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2020-08-01,Pulses and Products,False,False,False,False,Neither
+2020-08-01,Spices,False,False,False,False,Neither
+2020-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2020-08-01,Vegetables,False,False,False,False,Neither
+2020-09-01,Cereals and Products,False,False,False,False,Neither
+2020-09-01,Egg,False,False,False,False,Neither
+2020-09-01,Fruits,False,False,False,False,Neither
+2020-09-01,Meat and Fish,False,True,False,True,Urban only
+2020-09-01,Milk and Products,False,False,False,False,Neither
+2020-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2020-09-01,Oils and Fats,False,False,False,False,Neither
+2020-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2020-09-01,Pulses and Products,False,False,False,False,Neither
+2020-09-01,Spices,False,False,False,False,Neither
+2020-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2020-09-01,Vegetables,False,False,False,False,Neither
+2020-10-01,Cereals and Products,False,False,False,False,Neither
+2020-10-01,Egg,False,True,False,True,Urban only
+2020-10-01,Fruits,False,False,False,False,Neither
+2020-10-01,Meat and Fish,False,False,False,False,Neither
+2020-10-01,Milk and Products,False,False,False,False,Neither
+2020-10-01,Non-alcoholic Beverages,False,True,False,True,Urban only
+2020-10-01,Oils and Fats,False,False,False,False,Neither
+2020-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2020-10-01,Pulses and Products,False,False,False,False,Neither
+2020-10-01,Spices,False,False,False,False,Neither
+2020-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2020-10-01,Vegetables,False,False,False,False,Neither
+2020-11-01,Cereals and Products,False,False,False,False,Neither
+2020-11-01,Egg,True,True,True,True,Both sectors
+2020-11-01,Fruits,False,False,False,False,Neither
+2020-11-01,Meat and Fish,False,True,False,True,Urban only
+2020-11-01,Milk and Products,False,False,False,False,Neither
+2020-11-01,Non-alcoholic Beverages,False,True,False,True,Urban only
+2020-11-01,Oils and Fats,False,False,False,False,Neither
+2020-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2020-11-01,Pulses and Products,False,False,False,False,Neither
+2020-11-01,Spices,False,False,False,False,Neither
+2020-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2020-11-01,Vegetables,False,False,False,False,Neither
+2020-12-01,Cereals and Products,False,False,False,False,Neither
+2020-12-01,Egg,True,True,True,True,Both sectors
+2020-12-01,Fruits,False,False,False,False,Neither
+2020-12-01,Meat and Fish,False,True,False,True,Urban only
+2020-12-01,Milk and Products,False,False,False,False,Neither
+2020-12-01,Non-alcoholic Beverages,False,True,False,True,Urban only
+2020-12-01,Oils and Fats,False,False,False,False,Neither
+2020-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2020-12-01,Pulses and Products,False,False,False,False,Neither
+2020-12-01,Spices,False,False,False,False,Neither
+2020-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2020-12-01,Vegetables,False,False,False,False,Neither
+2021-01-01,Cereals and Products,False,False,False,False,Neither
+2021-01-01,Egg,True,False,True,False,Rural only
+2021-01-01,Fruits,False,False,False,False,Neither
+2021-01-01,Meat and Fish,False,True,False,True,Urban only
+2021-01-01,Milk and Products,False,False,False,False,Neither
+2021-01-01,Non-alcoholic Beverages,True,True,True,True,Both sectors
+2021-01-01,Oils and Fats,False,False,False,False,Neither
+2021-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-01-01,Pulses and Products,False,False,False,False,Neither
+2021-01-01,Spices,False,False,False,False,Neither
+2021-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-01-01,Vegetables,False,False,False,False,Neither
+2021-02-01,Cereals and Products,False,False,False,False,Neither
+2021-02-01,Egg,False,False,False,False,Neither
+2021-02-01,Fruits,False,False,False,False,Neither
+2021-02-01,Meat and Fish,False,True,False,True,Urban only
+2021-02-01,Milk and Products,False,False,False,False,Neither
+2021-02-01,Non-alcoholic Beverages,True,True,True,True,Both sectors
+2021-02-01,Oils and Fats,False,False,False,False,Neither
+2021-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-02-01,Pulses and Products,False,False,False,False,Neither
+2021-02-01,Spices,False,False,False,False,Neither
+2021-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-02-01,Vegetables,False,False,False,False,Neither
+2021-06-01,Cereals and Products,False,False,False,False,Neither
+2021-06-01,Egg,True,True,True,True,Both sectors
+2021-06-01,Fruits,True,True,True,True,Both sectors
+2021-06-01,Meat and Fish,False,False,False,False,Neither
+2021-06-01,Milk and Products,False,False,False,False,Neither
+2021-06-01,Non-alcoholic Beverages,True,False,True,False,Rural only
+2021-06-01,Oils and Fats,True,True,True,True,Both sectors
+2021-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-06-01,Pulses and Products,False,False,False,False,Neither
+2021-06-01,Spices,False,False,False,False,Neither
+2021-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-06-01,Vegetables,False,False,False,False,Neither
+2021-07-01,Cereals and Products,False,False,False,False,Neither
+2021-07-01,Egg,True,True,True,True,Both sectors
+2021-07-01,Fruits,True,True,True,True,Both sectors
+2021-07-01,Meat and Fish,False,False,False,False,Neither
+2021-07-01,Milk and Products,False,False,False,False,Neither
+2021-07-01,Non-alcoholic Beverages,True,True,True,True,Both sectors
+2021-07-01,Oils and Fats,True,True,True,True,Both sectors
+2021-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-07-01,Pulses and Products,False,False,False,False,Neither
+2021-07-01,Spices,False,False,False,False,Neither
+2021-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-07-01,Vegetables,False,False,False,False,Neither
+2021-08-01,Cereals and Products,False,False,False,False,Neither
+2021-08-01,Egg,True,True,True,True,Both sectors
+2021-08-01,Fruits,False,True,False,True,Urban only
+2021-08-01,Meat and Fish,False,False,False,False,Neither
+2021-08-01,Milk and Products,False,False,False,False,Neither
+2021-08-01,Non-alcoholic Beverages,True,True,True,True,Both sectors
+2021-08-01,Oils and Fats,True,True,True,True,Both sectors
+2021-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-08-01,Pulses and Products,False,False,False,False,Neither
+2021-08-01,Spices,False,False,False,False,Neither
+2021-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-08-01,Vegetables,False,False,False,False,Neither
+2021-09-01,Cereals and Products,False,False,False,False,Neither
+2021-09-01,Egg,True,True,True,True,Both sectors
+2021-09-01,Fruits,False,False,False,False,Neither
+2021-09-01,Meat and Fish,True,True,True,True,Both sectors
+2021-09-01,Milk and Products,False,False,False,False,Neither
+2021-09-01,Non-alcoholic Beverages,True,True,True,True,Both sectors
+2021-09-01,Oils and Fats,True,True,True,True,Both sectors
+2021-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-09-01,Pulses and Products,False,False,False,False,Neither
+2021-09-01,Spices,False,False,False,False,Neither
+2021-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-09-01,Vegetables,False,False,False,False,Neither
+2021-10-01,Cereals and Products,False,False,False,False,Neither
+2021-10-01,Egg,False,False,False,False,Neither
+2021-10-01,Fruits,False,False,False,False,Neither
+2021-10-01,Meat and Fish,True,False,True,False,Rural only
+2021-10-01,Milk and Products,False,False,False,False,Neither
+2021-10-01,Non-alcoholic Beverages,True,False,True,False,Rural only
+2021-10-01,Oils and Fats,True,True,True,True,Both sectors
+2021-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-10-01,Pulses and Products,False,False,False,False,Neither
+2021-10-01,Spices,False,False,False,False,Neither
+2021-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-10-01,Vegetables,False,False,False,False,Neither
+2021-11-01,Cereals and Products,False,False,False,False,Neither
+2021-11-01,Egg,False,False,False,False,Neither
+2021-11-01,Fruits,False,False,False,False,Neither
+2021-11-01,Meat and Fish,True,False,True,False,Rural only
+2021-11-01,Milk and Products,False,False,False,False,Neither
+2021-11-01,Non-alcoholic Beverages,True,False,True,False,Rural only
+2021-11-01,Oils and Fats,True,True,True,True,Both sectors
+2021-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-11-01,Pulses and Products,False,False,False,False,Neither
+2021-11-01,Spices,False,False,False,False,Neither
+2021-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-11-01,Vegetables,False,False,False,False,Neither
+2021-12-01,Cereals and Products,False,False,False,False,Neither
+2021-12-01,Egg,False,False,False,False,Neither
+2021-12-01,Fruits,False,False,False,False,Neither
+2021-12-01,Meat and Fish,False,False,False,False,Neither
+2021-12-01,Milk and Products,False,False,False,False,Neither
+2021-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2021-12-01,Oils and Fats,True,True,True,True,Both sectors
+2021-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2021-12-01,Pulses and Products,False,False,False,False,Neither
+2021-12-01,Spices,False,False,False,False,Neither
+2021-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2021-12-01,Vegetables,False,False,False,False,Neither
+2022-01-01,Cereals and Products,False,False,False,False,Neither
+2022-01-01,Egg,False,False,False,False,Neither
+2022-01-01,Fruits,False,False,False,False,Neither
+2022-01-01,Meat and Fish,True,False,True,False,Rural only
+2022-01-01,Milk and Products,False,False,False,False,Neither
+2022-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-01-01,Oils and Fats,False,False,False,False,Neither
+2022-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2022-01-01,Pulses and Products,False,False,False,False,Neither
+2022-01-01,Spices,False,False,False,False,Neither
+2022-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-01-01,Vegetables,False,False,False,False,Neither
+2022-02-01,Cereals and Products,False,False,False,False,Neither
+2022-02-01,Egg,False,False,False,False,Neither
+2022-02-01,Fruits,False,False,False,False,Neither
+2022-02-01,Meat and Fish,True,False,True,False,Rural only
+2022-02-01,Milk and Products,False,False,False,False,Neither
+2022-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-02-01,Oils and Fats,False,False,False,False,Neither
+2022-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2022-02-01,Pulses and Products,False,False,False,False,Neither
+2022-02-01,Spices,False,False,False,False,Neither
+2022-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-02-01,Vegetables,False,False,False,False,Neither
+2022-03-01,Cereals and Products,False,False,False,False,Neither
+2022-03-01,Egg,False,False,False,False,Neither
+2022-03-01,Fruits,False,False,False,False,Neither
+2022-03-01,Meat and Fish,True,False,True,False,Rural only
+2022-03-01,Milk and Products,False,False,False,False,Neither
+2022-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-03-01,Oils and Fats,False,False,False,False,Neither
+2022-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2022-03-01,Pulses and Products,False,False,False,False,Neither
+2022-03-01,Spices,False,False,False,False,Neither
+2022-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-03-01,Vegetables,False,False,False,False,Neither
+2022-04-01,Cereals and Products,False,False,False,False,Neither
+2022-04-01,Egg,False,False,False,False,Neither
+2022-04-01,Fruits,False,False,False,False,Neither
+2022-04-01,Meat and Fish,False,False,False,False,Neither
+2022-04-01,Milk and Products,False,False,False,False,Neither
+2022-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-04-01,Oils and Fats,False,False,False,False,Neither
+2022-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2022-04-01,Pulses and Products,False,False,False,False,Neither
+2022-04-01,Spices,False,False,False,False,Neither
+2022-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-04-01,Vegetables,False,False,False,False,Neither
+2022-05-01,Cereals and Products,False,False,False,False,Neither
+2022-05-01,Egg,False,False,False,False,Neither
+2022-05-01,Fruits,False,False,False,False,Neither
+2022-05-01,Meat and Fish,False,False,False,False,Neither
+2022-05-01,Milk and Products,False,False,False,False,Neither
+2022-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-05-01,Oils and Fats,False,False,False,False,Neither
+2022-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2022-05-01,Pulses and Products,False,False,False,False,Neither
+2022-05-01,Spices,False,False,False,False,Neither
+2022-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-05-01,Vegetables,False,False,False,False,Neither
+2022-06-01,Cereals and Products,False,False,False,False,Neither
+2022-06-01,Egg,False,False,False,False,Neither
+2022-06-01,Fruits,False,False,False,False,Neither
+2022-06-01,Meat and Fish,False,False,False,False,Neither
+2022-06-01,Milk and Products,False,False,False,False,Neither
+2022-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-06-01,Oils and Fats,False,False,False,False,Neither
+2022-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2022-06-01,Pulses and Products,False,False,False,False,Neither
+2022-06-01,Spices,False,False,False,False,Neither
+2022-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-06-01,Vegetables,False,False,False,False,Neither
+2022-07-01,Cereals and Products,False,False,False,False,Neither
+2022-07-01,Egg,False,False,False,False,Neither
+2022-07-01,Fruits,False,False,False,False,Neither
+2022-07-01,Meat and Fish,False,False,False,False,Neither
+2022-07-01,Milk and Products,False,False,False,False,Neither
+2022-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-07-01,Oils and Fats,False,False,False,False,Neither
+2022-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2022-07-01,Pulses and Products,False,False,False,False,Neither
+2022-07-01,Spices,False,False,False,False,Neither
+2022-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-07-01,Vegetables,False,False,False,False,Neither
+2022-08-01,Cereals and Products,False,False,False,False,Neither
+2022-08-01,Egg,False,False,False,False,Neither
+2022-08-01,Fruits,False,False,False,False,Neither
+2022-08-01,Meat and Fish,False,False,False,False,Neither
+2022-08-01,Milk and Products,False,False,False,False,Neither
+2022-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-08-01,Oils and Fats,False,False,False,False,Neither
+2022-08-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2022-08-01,Pulses and Products,False,False,False,False,Neither
+2022-08-01,Spices,False,False,False,False,Neither
+2022-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-08-01,Vegetables,False,False,False,False,Neither
+2022-09-01,Cereals and Products,True,False,True,False,Rural only
+2022-09-01,Egg,False,False,False,False,Neither
+2022-09-01,Fruits,False,False,False,False,Neither
+2022-09-01,Meat and Fish,False,False,False,False,Neither
+2022-09-01,Milk and Products,False,False,False,False,Neither
+2022-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-09-01,Oils and Fats,False,False,False,False,Neither
+2022-09-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2022-09-01,Pulses and Products,False,False,False,False,Neither
+2022-09-01,Spices,False,False,False,False,Neither
+2022-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-09-01,Vegetables,False,False,False,False,Neither
+2022-10-01,Cereals and Products,True,False,True,False,Rural only
+2022-10-01,Egg,False,False,False,False,Neither
+2022-10-01,Fruits,False,False,False,False,Neither
+2022-10-01,Meat and Fish,False,False,False,False,Neither
+2022-10-01,Milk and Products,False,False,False,False,Neither
+2022-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-10-01,Oils and Fats,False,False,False,False,Neither
+2022-10-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2022-10-01,Pulses and Products,False,False,False,False,Neither
+2022-10-01,Spices,False,False,False,False,Neither
+2022-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-10-01,Vegetables,False,False,False,False,Neither
+2022-11-01,Cereals and Products,True,True,True,True,Both sectors
+2022-11-01,Egg,False,False,False,False,Neither
+2022-11-01,Fruits,False,False,False,False,Neither
+2022-11-01,Meat and Fish,False,False,False,False,Neither
+2022-11-01,Milk and Products,True,False,True,False,Rural only
+2022-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-11-01,Oils and Fats,False,False,False,False,Neither
+2022-11-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2022-11-01,Pulses and Products,False,False,False,False,Neither
+2022-11-01,Spices,False,False,False,False,Neither
+2022-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-11-01,Vegetables,False,False,False,False,Neither
+2022-12-01,Cereals and Products,True,True,True,True,Both sectors
+2022-12-01,Egg,False,False,False,False,Neither
+2022-12-01,Fruits,False,False,False,False,Neither
+2022-12-01,Meat and Fish,False,False,False,False,Neither
+2022-12-01,Milk and Products,True,True,True,True,Both sectors
+2022-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2022-12-01,Oils and Fats,False,False,False,False,Neither
+2022-12-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2022-12-01,Pulses and Products,False,False,False,False,Neither
+2022-12-01,Spices,False,False,False,False,Neither
+2022-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2022-12-01,Vegetables,False,False,False,False,Neither
+2023-01-01,Cereals and Products,True,True,True,True,Both sectors
+2023-01-01,Egg,False,False,False,False,Neither
+2023-01-01,Fruits,False,False,False,False,Neither
+2023-01-01,Meat and Fish,False,False,False,False,Neither
+2023-01-01,Milk and Products,False,True,False,True,Urban only
+2023-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-01-01,Oils and Fats,False,False,False,False,Neither
+2023-01-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2023-01-01,Pulses and Products,False,False,False,False,Neither
+2023-01-01,Spices,False,False,False,False,Neither
+2023-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-01-01,Vegetables,False,False,False,False,Neither
+2023-02-01,Cereals and Products,True,True,True,True,Both sectors
+2023-02-01,Egg,False,False,False,False,Neither
+2023-02-01,Fruits,False,False,False,False,Neither
+2023-02-01,Meat and Fish,False,False,False,False,Neither
+2023-02-01,Milk and Products,True,True,True,True,Both sectors
+2023-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-02-01,Oils and Fats,False,False,False,False,Neither
+2023-02-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2023-02-01,Pulses and Products,False,False,False,False,Neither
+2023-02-01,Spices,False,False,False,False,Neither
+2023-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-02-01,Vegetables,False,False,False,False,Neither
+2023-03-01,Cereals and Products,True,True,True,True,Both sectors
+2023-03-01,Egg,False,False,False,False,Neither
+2023-03-01,Fruits,False,False,False,False,Neither
+2023-03-01,Meat and Fish,False,False,False,False,Neither
+2023-03-01,Milk and Products,True,True,True,True,Both sectors
+2023-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-03-01,Oils and Fats,False,False,False,False,Neither
+2023-03-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2023-03-01,Pulses and Products,False,False,False,False,Neither
+2023-03-01,Spices,False,False,False,False,Neither
+2023-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-03-01,Vegetables,False,False,False,False,Neither
+2023-04-01,Cereals and Products,True,True,True,True,Both sectors
+2023-04-01,Egg,False,False,False,False,Neither
+2023-04-01,Fruits,False,False,False,False,Neither
+2023-04-01,Meat and Fish,False,False,False,False,Neither
+2023-04-01,Milk and Products,True,True,True,True,Both sectors
+2023-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-04-01,Oils and Fats,False,False,False,False,Neither
+2023-04-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2023-04-01,Pulses and Products,False,False,False,False,Neither
+2023-04-01,Spices,False,False,False,False,Neither
+2023-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-04-01,Vegetables,False,False,False,False,Neither
+2023-05-01,Cereals and Products,False,True,False,True,Urban only
+2023-05-01,Egg,False,False,False,False,Neither
+2023-05-01,Fruits,False,False,False,False,Neither
+2023-05-01,Meat and Fish,False,False,False,False,Neither
+2023-05-01,Milk and Products,True,True,True,True,Both sectors
+2023-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-05-01,Oils and Fats,False,False,False,False,Neither
+2023-05-01,"Prepared Meals, Snacks, Sweets etc.",False,True,False,True,Urban only
+2023-05-01,Pulses and Products,False,False,False,False,Neither
+2023-05-01,Spices,False,False,False,False,Neither
+2023-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-05-01,Vegetables,False,False,False,False,Neither
+2023-06-01,Cereals and Products,False,False,False,False,Neither
+2023-06-01,Egg,False,False,False,False,Neither
+2023-06-01,Fruits,False,False,False,False,Neither
+2023-06-01,Meat and Fish,False,False,False,False,Neither
+2023-06-01,Milk and Products,True,True,True,True,Both sectors
+2023-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-06-01,Oils and Fats,False,False,False,False,Neither
+2023-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2023-06-01,Pulses and Products,False,False,False,False,Neither
+2023-06-01,Spices,False,False,False,False,Neither
+2023-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-06-01,Vegetables,False,False,False,False,Neither
+2023-07-01,Cereals and Products,False,False,False,False,Neither
+2023-07-01,Egg,False,False,False,False,Neither
+2023-07-01,Fruits,False,False,False,False,Neither
+2023-07-01,Meat and Fish,False,False,False,False,Neither
+2023-07-01,Milk and Products,True,True,True,True,Both sectors
+2023-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-07-01,Oils and Fats,False,False,False,False,Neither
+2023-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2023-07-01,Pulses and Products,False,False,False,False,Neither
+2023-07-01,Spices,True,False,True,False,Rural only
+2023-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-07-01,Vegetables,False,False,False,False,Neither
+2023-08-01,Cereals and Products,False,False,False,False,Neither
+2023-08-01,Egg,False,False,False,False,Neither
+2023-08-01,Fruits,False,False,False,False,Neither
+2023-08-01,Meat and Fish,False,False,False,False,Neither
+2023-08-01,Milk and Products,False,False,False,False,Neither
+2023-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-08-01,Oils and Fats,False,False,False,False,Neither
+2023-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2023-08-01,Pulses and Products,False,False,False,False,Neither
+2023-08-01,Spices,True,True,True,True,Both sectors
+2023-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-08-01,Vegetables,False,False,False,False,Neither
+2023-09-01,Cereals and Products,False,False,False,False,Neither
+2023-09-01,Egg,False,False,False,False,Neither
+2023-09-01,Fruits,False,False,False,False,Neither
+2023-09-01,Meat and Fish,False,False,False,False,Neither
+2023-09-01,Milk and Products,False,False,False,False,Neither
+2023-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-09-01,Oils and Fats,False,False,False,False,Neither
+2023-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2023-09-01,Pulses and Products,False,False,False,False,Neither
+2023-09-01,Spices,True,True,True,True,Both sectors
+2023-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-09-01,Vegetables,False,False,False,False,Neither
+2023-10-01,Cereals and Products,False,False,False,False,Neither
+2023-10-01,Egg,False,False,False,False,Neither
+2023-10-01,Fruits,False,False,False,False,Neither
+2023-10-01,Meat and Fish,False,False,False,False,Neither
+2023-10-01,Milk and Products,False,False,False,False,Neither
+2023-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-10-01,Oils and Fats,False,False,False,False,Neither
+2023-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2023-10-01,Pulses and Products,False,False,False,False,Neither
+2023-10-01,Spices,True,True,True,True,Both sectors
+2023-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-10-01,Vegetables,False,False,False,False,Neither
+2023-11-01,Cereals and Products,False,False,False,False,Neither
+2023-11-01,Egg,False,False,False,False,Neither
+2023-11-01,Fruits,False,False,False,False,Neither
+2023-11-01,Meat and Fish,False,False,False,False,Neither
+2023-11-01,Milk and Products,False,False,False,False,Neither
+2023-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-11-01,Oils and Fats,False,False,False,False,Neither
+2023-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2023-11-01,Pulses and Products,False,False,False,False,Neither
+2023-11-01,Spices,True,True,True,True,Both sectors
+2023-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-11-01,Vegetables,False,False,False,False,Neither
+2023-12-01,Cereals and Products,False,False,False,False,Neither
+2023-12-01,Egg,False,False,False,False,Neither
+2023-12-01,Fruits,False,True,False,True,Urban only
+2023-12-01,Meat and Fish,False,False,False,False,Neither
+2023-12-01,Milk and Products,False,False,False,False,Neither
+2023-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2023-12-01,Oils and Fats,False,False,False,False,Neither
+2023-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2023-12-01,Pulses and Products,False,False,False,False,Neither
+2023-12-01,Spices,True,True,True,True,Both sectors
+2023-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2023-12-01,Vegetables,False,False,False,False,Neither
+2024-01-01,Cereals and Products,False,False,False,False,Neither
+2024-01-01,Egg,False,False,False,False,Neither
+2024-01-01,Fruits,True,False,True,False,Rural only
+2024-01-01,Meat and Fish,False,False,False,False,Neither
+2024-01-01,Milk and Products,False,False,False,False,Neither
+2024-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-01-01,Oils and Fats,False,False,False,False,Neither
+2024-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-01-01,Pulses and Products,False,False,False,False,Neither
+2024-01-01,Spices,False,False,False,False,Neither
+2024-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-01-01,Vegetables,False,False,False,False,Neither
+2024-02-01,Cereals and Products,False,False,False,False,Neither
+2024-02-01,Egg,False,False,False,False,Neither
+2024-02-01,Fruits,False,False,False,False,Neither
+2024-02-01,Meat and Fish,False,False,False,False,Neither
+2024-02-01,Milk and Products,False,False,False,False,Neither
+2024-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-02-01,Oils and Fats,False,False,False,False,Neither
+2024-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-02-01,Pulses and Products,False,False,False,False,Neither
+2024-02-01,Spices,False,False,False,False,Neither
+2024-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-02-01,Vegetables,False,False,False,False,Neither
+2024-03-01,Cereals and Products,False,False,False,False,Neither
+2024-03-01,Egg,False,False,False,False,Neither
+2024-03-01,Fruits,False,False,False,False,Neither
+2024-03-01,Meat and Fish,False,False,False,False,Neither
+2024-03-01,Milk and Products,False,False,False,False,Neither
+2024-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-03-01,Oils and Fats,False,False,False,False,Neither
+2024-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-03-01,Pulses and Products,False,False,False,False,Neither
+2024-03-01,Spices,False,False,False,False,Neither
+2024-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-03-01,Vegetables,False,False,False,False,Neither
+2024-04-01,Cereals and Products,False,False,False,False,Neither
+2024-04-01,Egg,False,False,False,False,Neither
+2024-04-01,Fruits,False,False,False,False,Neither
+2024-04-01,Meat and Fish,False,False,False,False,Neither
+2024-04-01,Milk and Products,False,False,False,False,Neither
+2024-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-04-01,Oils and Fats,False,False,False,False,Neither
+2024-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-04-01,Pulses and Products,False,False,False,False,Neither
+2024-04-01,Spices,False,False,False,False,Neither
+2024-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-04-01,Vegetables,False,False,False,False,Neither
+2024-05-01,Cereals and Products,False,False,False,False,Neither
+2024-05-01,Egg,False,False,False,False,Neither
+2024-05-01,Fruits,False,False,False,False,Neither
+2024-05-01,Meat and Fish,False,False,False,False,Neither
+2024-05-01,Milk and Products,False,False,False,False,Neither
+2024-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-05-01,Oils and Fats,False,False,False,False,Neither
+2024-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-05-01,Pulses and Products,False,False,False,False,Neither
+2024-05-01,Spices,False,False,False,False,Neither
+2024-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-05-01,Vegetables,False,False,False,False,Neither
+2024-06-01,Cereals and Products,False,False,False,False,Neither
+2024-06-01,Egg,False,False,False,False,Neither
+2024-06-01,Fruits,False,False,False,False,Neither
+2024-06-01,Meat and Fish,False,False,False,False,Neither
+2024-06-01,Milk and Products,False,False,False,False,Neither
+2024-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-06-01,Oils and Fats,False,False,False,False,Neither
+2024-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-06-01,Pulses and Products,False,False,False,False,Neither
+2024-06-01,Spices,False,False,False,False,Neither
+2024-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-06-01,Vegetables,False,False,False,False,Neither
+2024-07-01,Cereals and Products,False,False,False,False,Neither
+2024-07-01,Egg,False,False,False,False,Neither
+2024-07-01,Fruits,False,False,False,False,Neither
+2024-07-01,Meat and Fish,False,False,False,False,Neither
+2024-07-01,Milk and Products,False,False,False,False,Neither
+2024-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-07-01,Oils and Fats,False,False,False,False,Neither
+2024-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-07-01,Pulses and Products,False,False,False,False,Neither
+2024-07-01,Spices,False,False,False,False,Neither
+2024-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-07-01,Vegetables,False,False,False,False,Neither
+2024-08-01,Cereals and Products,False,False,False,False,Neither
+2024-08-01,Egg,False,False,False,False,Neither
+2024-08-01,Fruits,False,False,False,False,Neither
+2024-08-01,Meat and Fish,False,False,False,False,Neither
+2024-08-01,Milk and Products,False,False,False,False,Neither
+2024-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-08-01,Oils and Fats,False,False,False,False,Neither
+2024-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-08-01,Pulses and Products,False,False,False,False,Neither
+2024-08-01,Spices,False,False,False,False,Neither
+2024-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-08-01,Vegetables,False,False,False,False,Neither
+2024-09-01,Cereals and Products,False,False,False,False,Neither
+2024-09-01,Egg,False,False,False,False,Neither
+2024-09-01,Fruits,False,False,False,False,Neither
+2024-09-01,Meat and Fish,False,False,False,False,Neither
+2024-09-01,Milk and Products,False,False,False,False,Neither
+2024-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-09-01,Oils and Fats,False,False,False,False,Neither
+2024-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-09-01,Pulses and Products,False,False,False,False,Neither
+2024-09-01,Spices,False,False,False,False,Neither
+2024-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-09-01,Vegetables,False,False,False,False,Neither
+2024-10-01,Cereals and Products,False,False,False,False,Neither
+2024-10-01,Egg,False,False,False,False,Neither
+2024-10-01,Fruits,False,False,False,False,Neither
+2024-10-01,Meat and Fish,False,False,False,False,Neither
+2024-10-01,Milk and Products,False,False,False,False,Neither
+2024-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-10-01,Oils and Fats,False,False,False,False,Neither
+2024-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-10-01,Pulses and Products,False,False,False,False,Neither
+2024-10-01,Spices,False,False,False,False,Neither
+2024-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-10-01,Vegetables,True,False,True,False,Rural only
+2024-11-01,Cereals and Products,False,False,False,False,Neither
+2024-11-01,Egg,False,False,False,False,Neither
+2024-11-01,Fruits,False,False,False,False,Neither
+2024-11-01,Meat and Fish,False,False,False,False,Neither
+2024-11-01,Milk and Products,False,False,False,False,Neither
+2024-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-11-01,Oils and Fats,False,False,False,False,Neither
+2024-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-11-01,Pulses and Products,False,False,False,False,Neither
+2024-11-01,Spices,False,False,False,False,Neither
+2024-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-11-01,Vegetables,False,False,False,False,Neither
+2024-12-01,Cereals and Products,False,False,False,False,Neither
+2024-12-01,Egg,False,False,False,False,Neither
+2024-12-01,Fruits,False,False,False,False,Neither
+2024-12-01,Meat and Fish,False,False,False,False,Neither
+2024-12-01,Milk and Products,False,False,False,False,Neither
+2024-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2024-12-01,Oils and Fats,False,False,False,False,Neither
+2024-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2024-12-01,Pulses and Products,False,False,False,False,Neither
+2024-12-01,Spices,False,False,False,False,Neither
+2024-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2024-12-01,Vegetables,False,False,False,False,Neither
+2025-01-01,Cereals and Products,False,False,False,False,Neither
+2025-01-01,Egg,False,False,False,False,Neither
+2025-01-01,Fruits,False,False,False,False,Neither
+2025-01-01,Meat and Fish,False,False,False,False,Neither
+2025-01-01,Milk and Products,False,False,False,False,Neither
+2025-01-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-01-01,Oils and Fats,False,False,False,False,Neither
+2025-01-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-01-01,Pulses and Products,False,False,False,False,Neither
+2025-01-01,Spices,False,False,False,False,Neither
+2025-01-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-01-01,Vegetables,False,False,False,False,Neither
+2025-02-01,Cereals and Products,False,False,False,False,Neither
+2025-02-01,Egg,False,False,False,False,Neither
+2025-02-01,Fruits,False,False,False,False,Neither
+2025-02-01,Meat and Fish,False,False,False,False,Neither
+2025-02-01,Milk and Products,False,False,False,False,Neither
+2025-02-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-02-01,Oils and Fats,False,False,False,False,Neither
+2025-02-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-02-01,Pulses and Products,False,False,False,False,Neither
+2025-02-01,Spices,False,False,False,False,Neither
+2025-02-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-02-01,Vegetables,False,False,False,False,Neither
+2025-03-01,Cereals and Products,False,False,False,False,Neither
+2025-03-01,Egg,False,False,False,False,Neither
+2025-03-01,Fruits,True,False,True,False,Rural only
+2025-03-01,Meat and Fish,False,False,False,False,Neither
+2025-03-01,Milk and Products,False,False,False,False,Neither
+2025-03-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-03-01,Oils and Fats,False,False,False,False,Neither
+2025-03-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-03-01,Pulses and Products,False,False,False,False,Neither
+2025-03-01,Spices,False,False,False,False,Neither
+2025-03-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-03-01,Vegetables,False,False,False,False,Neither
+2025-04-01,Cereals and Products,False,False,False,False,Neither
+2025-04-01,Egg,False,False,False,False,Neither
+2025-04-01,Fruits,False,False,False,False,Neither
+2025-04-01,Meat and Fish,False,False,False,False,Neither
+2025-04-01,Milk and Products,False,False,False,False,Neither
+2025-04-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-04-01,Oils and Fats,False,False,False,False,Neither
+2025-04-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-04-01,Pulses and Products,False,False,False,False,Neither
+2025-04-01,Spices,False,False,False,False,Neither
+2025-04-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-04-01,Vegetables,False,False,False,False,Neither
+2025-05-01,Cereals and Products,False,False,False,False,Neither
+2025-05-01,Egg,False,False,False,False,Neither
+2025-05-01,Fruits,False,False,False,False,Neither
+2025-05-01,Meat and Fish,False,False,False,False,Neither
+2025-05-01,Milk and Products,False,False,False,False,Neither
+2025-05-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-05-01,Oils and Fats,False,False,False,False,Neither
+2025-05-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-05-01,Pulses and Products,False,False,False,False,Neither
+2025-05-01,Spices,False,False,False,False,Neither
+2025-05-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-05-01,Vegetables,False,False,False,False,Neither
+2025-06-01,Cereals and Products,False,False,False,False,Neither
+2025-06-01,Egg,False,False,False,False,Neither
+2025-06-01,Fruits,False,False,False,False,Neither
+2025-06-01,Meat and Fish,False,False,False,False,Neither
+2025-06-01,Milk and Products,False,False,False,False,Neither
+2025-06-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-06-01,Oils and Fats,False,False,False,False,Neither
+2025-06-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-06-01,Pulses and Products,False,False,False,False,Neither
+2025-06-01,Spices,False,False,False,False,Neither
+2025-06-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-06-01,Vegetables,False,False,False,False,Neither
+2025-07-01,Cereals and Products,False,False,False,False,Neither
+2025-07-01,Egg,False,False,False,False,Neither
+2025-07-01,Fruits,False,False,False,False,Neither
+2025-07-01,Meat and Fish,False,False,False,False,Neither
+2025-07-01,Milk and Products,False,False,False,False,Neither
+2025-07-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-07-01,Oils and Fats,False,False,False,False,Neither
+2025-07-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-07-01,Pulses and Products,False,False,False,False,Neither
+2025-07-01,Spices,False,False,False,False,Neither
+2025-07-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-07-01,Vegetables,False,False,False,False,Neither
+2025-08-01,Cereals and Products,False,False,False,False,Neither
+2025-08-01,Egg,False,False,False,False,Neither
+2025-08-01,Fruits,False,False,False,False,Neither
+2025-08-01,Meat and Fish,False,False,False,False,Neither
+2025-08-01,Milk and Products,False,False,False,False,Neither
+2025-08-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-08-01,Oils and Fats,False,False,False,False,Neither
+2025-08-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-08-01,Pulses and Products,False,False,False,False,Neither
+2025-08-01,Spices,False,False,False,False,Neither
+2025-08-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-08-01,Vegetables,False,False,False,False,Neither
+2025-09-01,Cereals and Products,False,False,False,False,Neither
+2025-09-01,Egg,False,False,False,False,Neither
+2025-09-01,Fruits,False,False,False,False,Neither
+2025-09-01,Meat and Fish,False,False,False,False,Neither
+2025-09-01,Milk and Products,False,False,False,False,Neither
+2025-09-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-09-01,Oils and Fats,False,False,False,False,Neither
+2025-09-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-09-01,Pulses and Products,False,False,False,False,Neither
+2025-09-01,Spices,False,False,False,False,Neither
+2025-09-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-09-01,Vegetables,False,False,False,False,Neither
+2025-10-01,Cereals and Products,False,False,False,False,Neither
+2025-10-01,Egg,False,False,False,False,Neither
+2025-10-01,Fruits,False,False,False,False,Neither
+2025-10-01,Meat and Fish,False,False,False,False,Neither
+2025-10-01,Milk and Products,False,False,False,False,Neither
+2025-10-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-10-01,Oils and Fats,False,False,False,False,Neither
+2025-10-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-10-01,Pulses and Products,False,False,False,False,Neither
+2025-10-01,Spices,False,False,False,False,Neither
+2025-10-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-10-01,Vegetables,False,False,False,False,Neither
+2025-11-01,Cereals and Products,False,False,False,False,Neither
+2025-11-01,Egg,False,False,False,False,Neither
+2025-11-01,Fruits,False,False,False,False,Neither
+2025-11-01,Meat and Fish,False,False,False,False,Neither
+2025-11-01,Milk and Products,False,False,False,False,Neither
+2025-11-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-11-01,Oils and Fats,False,False,False,False,Neither
+2025-11-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-11-01,Pulses and Products,False,False,False,False,Neither
+2025-11-01,Spices,False,False,False,False,Neither
+2025-11-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-11-01,Vegetables,False,False,False,False,Neither
+2025-12-01,Cereals and Products,False,False,False,False,Neither
+2025-12-01,Egg,False,False,False,False,Neither
+2025-12-01,Fruits,False,False,False,False,Neither
+2025-12-01,Meat and Fish,False,False,False,False,Neither
+2025-12-01,Milk and Products,False,False,False,False,Neither
+2025-12-01,Non-alcoholic Beverages,False,False,False,False,Neither
+2025-12-01,Oils and Fats,False,False,False,False,Neither
+2025-12-01,"Prepared Meals, Snacks, Sweets etc.",False,False,False,False,Neither
+2025-12-01,Pulses and Products,False,False,False,False,Neither
+2025-12-01,Spices,False,False,False,False,Neither
+2025-12-01,Sugar and Confectionery,False,False,False,False,Neither
+2025-12-01,Vegetables,False,False,False,False,Neither

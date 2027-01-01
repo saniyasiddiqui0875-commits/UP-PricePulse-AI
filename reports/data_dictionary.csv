@@ -1,0 +1,13 @@
+Variable,Description,Type
+baseyear,CPI index base year,Integer
+year,Calendar year,Integer
+month,Month name,String
+month_num,Month number,Integer
+date,Monthly observation date,Date
+state,State name,String
+sector,Rural or Urban category,String
+group,CPI expenditure group,String
+subgroup,Food and Beverages subgroup,String
+index,Consumer Price Index value,Numeric
+inflation,Official year-on-year inflation rate,Numeric
+status,Observation status as supplied by source,String

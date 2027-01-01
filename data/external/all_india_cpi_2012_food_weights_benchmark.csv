@@ -1,0 +1,13 @@
+subgroup,subgroup_code,rural_weight_pct,urban_weight_pct,base_year,geographic_scope,weight_source
+Cereals and Products,1.1.01,12.35,6.59,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Meat and Fish,1.1.02,4.38,2.73,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Egg,1.1.03,0.49,0.36,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Milk and Products,1.1.04,7.72,5.33,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Oils and Fats,1.1.05,4.21,2.81,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Fruits,1.1.06,2.88,2.9,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Vegetables,1.1.07,7.46,4.41,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Pulses and Products,1.1.08,2.95,1.73,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Sugar and Confectionery,1.1.09,1.7,0.97,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Spices,1.1.10,3.11,1.79,2012,All India,NSS 68th Round Consumer Expenditure Survey
+Non-alcoholic Beverages,1.2.11,1.37,1.13,2012,All India,NSS 68th Round Consumer Expenditure Survey
+"Prepared Meals, Snacks, Sweets etc.",1.1.12,5.56,5.54,2012,All India,NSS 68th Round Consumer Expenditure Survey

@@ -1,0 +1,418 @@
+date,subgroup,sector,static_shock,rolling_shock,classification
+2015-07-01,Sugar and Confectionery,Urban,True,False,Static only
+2015-08-01,Sugar and Confectionery,Urban,True,False,Static only
+2015-10-01,Pulses and Products,Rural,True,False,Static only
+2015-10-01,Pulses and Products,Urban,True,False,Static only
+2015-11-01,Pulses and Products,Rural,True,False,Static only
+2015-11-01,Pulses and Products,Urban,True,False,Static only
+2015-12-01,Pulses and Products,Rural,True,False,Static only
+2015-12-01,Pulses and Products,Urban,True,False,Static only
+2016-01-01,Pulses and Products,Rural,True,False,Static only
+2016-01-01,Pulses and Products,Urban,True,False,Static only
+2016-02-01,Pulses and Products,Rural,True,False,Static only
+2016-03-01,Pulses and Products,Rural,True,False,Static only
+2016-04-01,Pulses and Products,Rural,True,False,Static only
+2016-05-01,Pulses and Products,Rural,True,False,Static only
+2016-06-01,Sugar and Confectionery,Urban,True,False,Static only
+2016-07-01,Sugar and Confectionery,Urban,True,False,Static only
+2016-08-01,Sugar and Confectionery,Rural,True,False,Static only
+2016-08-01,Sugar and Confectionery,Urban,True,False,Static only
+2016-09-01,Sugar and Confectionery,Rural,True,False,Static only
+2016-09-01,Sugar and Confectionery,Urban,True,False,Static only
+2016-10-01,Sugar and Confectionery,Rural,True,False,Static only
+2016-10-01,Sugar and Confectionery,Urban,True,False,Static only
+2016-11-01,Sugar and Confectionery,Rural,True,False,Static only
+2016-11-01,Sugar and Confectionery,Urban,True,False,Static only
+2016-12-01,Sugar and Confectionery,Rural,True,False,Static only
+2016-12-01,Sugar and Confectionery,Urban,True,False,Static only
+2017-01-01,Cereals and Products,Urban,False,True,Rolling only
+2017-01-01,Pulses and Products,Urban,False,True,Rolling only
+2017-01-01,Spices,Rural,False,True,Rolling only
+2017-01-01,Spices,Urban,False,True,Rolling only
+2017-01-01,Sugar and Confectionery,Rural,True,False,Static only
+2017-02-01,Cereals and Products,Urban,False,True,Rolling only
+2017-02-01,Fruits,Urban,False,True,Rolling only
+2017-02-01,Meat and Fish,Rural,False,True,Rolling only
+2017-02-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-02-01,Pulses and Products,Urban,False,True,Rolling only
+2017-02-01,Spices,Rural,False,True,Rolling only
+2017-02-01,Sugar and Confectionery,Rural,True,False,Static only
+2017-03-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-03-01,Spices,Rural,False,True,Rolling only
+2017-04-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-04-01,Pulses and Products,Rural,False,True,Rolling only
+2017-04-01,Spices,Rural,False,True,Rolling only
+2017-05-01,Pulses and Products,Rural,False,True,Rolling only
+2017-05-01,Spices,Rural,False,True,Rolling only
+2017-05-01,Spices,Urban,False,True,Rolling only
+2017-06-01,Spices,Rural,False,True,Rolling only
+2017-06-01,Spices,Urban,False,True,Rolling only
+2017-06-01,Vegetables,Rural,False,True,Rolling only
+2017-07-01,Pulses and Products,Urban,True,False,Static only
+2017-07-01,Spices,Rural,False,True,Rolling only
+2017-08-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-08-01,Spices,Rural,False,True,Rolling only
+2017-09-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-09-01,Spices,Rural,False,True,Rolling only
+2017-10-01,Cereals and Products,Rural,False,True,Rolling only
+2017-10-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-10-01,Spices,Rural,False,True,Rolling only
+2017-11-01,Cereals and Products,Rural,False,True,Rolling only
+2017-11-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-11-01,Spices,Rural,False,True,Rolling only
+2017-11-01,Vegetables,Urban,False,True,Rolling only
+2017-12-01,Cereals and Products,Rural,False,True,Rolling only
+2017-12-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2017-12-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2017-12-01,Spices,Rural,False,True,Rolling only
+2017-12-01,Vegetables,Rural,False,True,Rolling only
+2017-12-01,Vegetables,Urban,False,True,Rolling only
+2018-01-01,Cereals and Products,Rural,False,True,Rolling only
+2018-01-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2018-01-01,Spices,Rural,False,True,Rolling only
+2018-01-01,Vegetables,Rural,False,True,Rolling only
+2018-01-01,Vegetables,Urban,False,True,Rolling only
+2018-02-01,Cereals and Products,Rural,False,True,Rolling only
+2018-02-01,Egg,Rural,False,True,Rolling only
+2018-02-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2018-02-01,Vegetables,Rural,False,True,Rolling only
+2018-03-01,Egg,Rural,False,True,Rolling only
+2018-03-01,Meat and Fish,Urban,False,True,Rolling only
+2018-03-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2018-03-01,Vegetables,Rural,False,True,Rolling only
+2018-04-01,Meat and Fish,Urban,False,True,Rolling only
+2018-04-01,Milk and Products,Urban,False,True,Rolling only
+2018-04-01,Vegetables,Rural,False,True,Rolling only
+2018-05-01,Fruits,Rural,False,True,Rolling only
+2018-05-01,Meat and Fish,Rural,False,True,Rolling only
+2018-05-01,Meat and Fish,Urban,False,True,Rolling only
+2018-05-01,Milk and Products,Urban,False,True,Rolling only
+2018-05-01,Sugar and Confectionery,Urban,True,False,Static only
+2018-06-01,Meat and Fish,Rural,False,True,Rolling only
+2018-06-01,Meat and Fish,Urban,False,True,Rolling only
+2018-06-01,Milk and Products,Urban,False,True,Rolling only
+2018-06-01,Vegetables,Rural,False,True,Rolling only
+2018-07-01,Meat and Fish,Rural,False,True,Rolling only
+2018-07-01,Meat and Fish,Urban,False,True,Rolling only
+2018-09-01,Meat and Fish,Urban,False,True,Rolling only
+2018-09-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2018-10-01,Cereals and Products,Rural,False,True,Rolling only
+2018-10-01,Meat and Fish,Urban,True,True,Both methods
+2018-10-01,Milk and Products,Rural,False,True,Rolling only
+2018-10-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2018-11-01,Meat and Fish,Rural,False,True,Rolling only
+2018-11-01,Meat and Fish,Urban,True,True,Both methods
+2018-11-01,Milk and Products,Rural,False,True,Rolling only
+2018-11-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2018-11-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2018-12-01,Egg,Rural,False,True,Rolling only
+2018-12-01,Egg,Urban,True,True,Both methods
+2018-12-01,Meat and Fish,Rural,False,True,Rolling only
+2018-12-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2019-01-01,Egg,Rural,False,True,Rolling only
+2019-02-01,Egg,Rural,False,True,Rolling only
+2019-02-01,Fruits,Rural,False,True,Rolling only
+2019-03-01,Cereals and Products,Rural,False,True,Rolling only
+2019-03-01,Egg,Rural,False,True,Rolling only
+2019-03-01,Fruits,Rural,False,True,Rolling only
+2019-04-01,Cereals and Products,Rural,False,True,Rolling only
+2019-04-01,Egg,Rural,False,True,Rolling only
+2019-04-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2019-05-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2019-06-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2019-07-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2019-08-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2019-08-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2019-09-01,"Prepared Meals, Snacks, Sweets etc.",Rural,True,True,Both methods
+2019-09-01,Spices,Rural,False,True,Rolling only
+2019-10-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2019-10-01,"Prepared Meals, Snacks, Sweets etc.",Rural,True,True,Both methods
+2019-10-01,Pulses and Products,Rural,False,True,Rolling only
+2019-10-01,Spices,Rural,False,True,Rolling only
+2019-10-01,Spices,Urban,False,True,Rolling only
+2019-11-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2019-11-01,Oils and Fats,Rural,False,True,Rolling only
+2019-11-01,Pulses and Products,Rural,False,True,Rolling only
+2019-11-01,Spices,Rural,False,True,Rolling only
+2019-11-01,Spices,Urban,False,True,Rolling only
+2019-11-01,Vegetables,Urban,False,True,Rolling only
+2019-12-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2019-12-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2019-12-01,Pulses and Products,Rural,False,True,Rolling only
+2019-12-01,Spices,Rural,False,True,Rolling only
+2019-12-01,Spices,Urban,False,True,Rolling only
+2019-12-01,Vegetables,Rural,True,True,Both methods
+2019-12-01,Vegetables,Urban,True,True,Both methods
+2020-01-01,Egg,Rural,False,True,Rolling only
+2020-01-01,Egg,Urban,False,True,Rolling only
+2020-01-01,Milk and Products,Urban,False,True,Rolling only
+2020-01-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2020-01-01,Oils and Fats,Rural,False,True,Rolling only
+2020-01-01,Oils and Fats,Urban,False,True,Rolling only
+2020-01-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2020-01-01,Pulses and Products,Rural,False,True,Rolling only
+2020-01-01,Spices,Rural,False,True,Rolling only
+2020-01-01,Spices,Urban,False,True,Rolling only
+2020-01-01,Vegetables,Rural,True,True,Both methods
+2020-01-01,Vegetables,Urban,True,True,Both methods
+2020-02-01,Milk and Products,Urban,False,True,Rolling only
+2020-02-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2020-02-01,Oils and Fats,Rural,False,True,Rolling only
+2020-02-01,Oils and Fats,Urban,False,True,Rolling only
+2020-02-01,Spices,Rural,False,True,Rolling only
+2020-02-01,Spices,Urban,False,True,Rolling only
+2020-02-01,Vegetables,Urban,True,False,Static only
+2020-08-01,Meat and Fish,Urban,True,True,Both methods
+2020-08-01,Milk and Products,Rural,False,True,Rolling only
+2020-08-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2020-08-01,Oils and Fats,Rural,False,True,Rolling only
+2020-08-01,Oils and Fats,Urban,False,True,Rolling only
+2020-08-01,Spices,Rural,False,True,Rolling only
+2020-08-01,Spices,Urban,False,True,Rolling only
+2020-09-01,Meat and Fish,Urban,True,True,Both methods
+2020-09-01,Non-alcoholic Beverages,Urban,False,True,Rolling only
+2020-09-01,Oils and Fats,Rural,False,True,Rolling only
+2020-09-01,Oils and Fats,Urban,False,True,Rolling only
+2020-09-01,Spices,Urban,False,True,Rolling only
+2020-10-01,Egg,Rural,False,True,Rolling only
+2020-10-01,Egg,Urban,True,True,Both methods
+2020-10-01,Meat and Fish,Urban,False,True,Rolling only
+2020-10-01,Non-alcoholic Beverages,Urban,True,True,Both methods
+2020-10-01,Oils and Fats,Rural,False,True,Rolling only
+2020-10-01,Oils and Fats,Urban,False,True,Rolling only
+2020-11-01,Egg,Rural,True,True,Both methods
+2020-11-01,Egg,Urban,True,True,Both methods
+2020-11-01,Meat and Fish,Urban,True,True,Both methods
+2020-11-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2020-11-01,Non-alcoholic Beverages,Urban,True,True,Both methods
+2020-11-01,Oils and Fats,Rural,False,True,Rolling only
+2020-11-01,Oils and Fats,Urban,False,True,Rolling only
+2020-12-01,Cereals and Products,Rural,False,True,Rolling only
+2020-12-01,Egg,Rural,True,True,Both methods
+2020-12-01,Egg,Urban,True,True,Both methods
+2020-12-01,Meat and Fish,Urban,True,True,Both methods
+2020-12-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2020-12-01,Non-alcoholic Beverages,Urban,True,True,Both methods
+2020-12-01,Oils and Fats,Rural,False,True,Rolling only
+2020-12-01,Oils and Fats,Urban,False,True,Rolling only
+2021-01-01,Cereals and Products,Rural,False,True,Rolling only
+2021-01-01,Egg,Rural,True,False,Static only
+2021-01-01,Meat and Fish,Urban,True,False,Static only
+2021-01-01,Non-alcoholic Beverages,Rural,True,True,Both methods
+2021-01-01,Non-alcoholic Beverages,Urban,True,True,Both methods
+2021-01-01,Oils and Fats,Rural,False,True,Rolling only
+2021-01-01,Vegetables,Rural,False,True,Rolling only
+2021-02-01,Cereals and Products,Rural,False,True,Rolling only
+2021-02-01,Meat and Fish,Urban,True,False,Static only
+2021-02-01,Non-alcoholic Beverages,Rural,True,True,Both methods
+2021-02-01,Non-alcoholic Beverages,Urban,True,True,Both methods
+2021-02-01,Oils and Fats,Rural,False,True,Rolling only
+2021-02-01,Oils and Fats,Urban,False,True,Rolling only
+2021-06-01,Cereals and Products,Urban,False,True,Rolling only
+2021-06-01,Egg,Rural,True,False,Static only
+2021-06-01,Egg,Urban,True,False,Static only
+2021-06-01,Fruits,Rural,True,True,Both methods
+2021-06-01,Fruits,Urban,True,True,Both methods
+2021-06-01,Non-alcoholic Beverages,Rural,True,True,Both methods
+2021-06-01,Oils and Fats,Rural,True,True,Both methods
+2021-06-01,Oils and Fats,Urban,True,True,Both methods
+2021-06-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2021-07-01,Cereals and Products,Urban,False,True,Rolling only
+2021-07-01,Egg,Rural,True,False,Static only
+2021-07-01,Egg,Urban,True,False,Static only
+2021-07-01,Fruits,Rural,True,True,Both methods
+2021-07-01,Fruits,Urban,True,True,Both methods
+2021-07-01,Non-alcoholic Beverages,Rural,True,True,Both methods
+2021-07-01,Non-alcoholic Beverages,Urban,True,False,Static only
+2021-07-01,Oils and Fats,Rural,True,True,Both methods
+2021-07-01,Oils and Fats,Urban,True,True,Both methods
+2021-07-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2021-07-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2021-08-01,Cereals and Products,Urban,False,True,Rolling only
+2021-08-01,Egg,Rural,True,False,Static only
+2021-08-01,Egg,Urban,True,False,Static only
+2021-08-01,Fruits,Urban,True,False,Static only
+2021-08-01,Non-alcoholic Beverages,Rural,True,True,Both methods
+2021-08-01,Non-alcoholic Beverages,Urban,True,False,Static only
+2021-08-01,Oils and Fats,Rural,True,True,Both methods
+2021-08-01,Oils and Fats,Urban,True,True,Both methods
+2021-08-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2021-09-01,Egg,Rural,True,False,Static only
+2021-09-01,Egg,Urban,True,False,Static only
+2021-09-01,Meat and Fish,Rural,True,False,Static only
+2021-09-01,Meat and Fish,Urban,True,False,Static only
+2021-09-01,Non-alcoholic Beverages,Rural,True,True,Both methods
+2021-09-01,Non-alcoholic Beverages,Urban,True,False,Static only
+2021-09-01,Oils and Fats,Rural,True,True,Both methods
+2021-09-01,Oils and Fats,Urban,True,True,Both methods
+2021-09-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2021-10-01,Meat and Fish,Rural,True,False,Static only
+2021-10-01,Non-alcoholic Beverages,Rural,True,False,Static only
+2021-10-01,Oils and Fats,Rural,True,True,Both methods
+2021-10-01,Oils and Fats,Urban,True,True,Both methods
+2021-10-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2021-10-01,Sugar and Confectionery,Rural,False,True,Rolling only
+2021-11-01,Meat and Fish,Rural,True,False,Static only
+2021-11-01,Non-alcoholic Beverages,Rural,True,False,Static only
+2021-11-01,Oils and Fats,Rural,True,False,Static only
+2021-11-01,Oils and Fats,Urban,True,False,Static only
+2021-11-01,Sugar and Confectionery,Rural,False,True,Rolling only
+2021-12-01,Oils and Fats,Rural,True,False,Static only
+2021-12-01,Oils and Fats,Urban,True,False,Static only
+2022-01-01,Meat and Fish,Rural,True,False,Static only
+2022-02-01,Meat and Fish,Rural,True,False,Static only
+2022-03-01,Meat and Fish,Rural,True,False,Static only
+2022-05-01,Pulses and Products,Rural,False,True,Rolling only
+2022-05-01,Pulses and Products,Urban,False,True,Rolling only
+2022-06-01,Egg,Rural,False,True,Rolling only
+2022-06-01,Egg,Urban,False,True,Rolling only
+2022-06-01,Milk and Products,Urban,False,True,Rolling only
+2022-06-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2022-06-01,Pulses and Products,Rural,False,True,Rolling only
+2022-07-01,Egg,Urban,False,True,Rolling only
+2022-07-01,Meat and Fish,Rural,False,True,Rolling only
+2022-07-01,"Prepared Meals, Snacks, Sweets etc.",Urban,False,True,Rolling only
+2022-08-01,Cereals and Products,Rural,False,True,Rolling only
+2022-08-01,Cereals and Products,Urban,False,True,Rolling only
+2022-08-01,Meat and Fish,Rural,False,True,Rolling only
+2022-08-01,Milk and Products,Rural,False,True,Rolling only
+2022-08-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,True,Both methods
+2022-08-01,Spices,Urban,False,True,Rolling only
+2022-09-01,Cereals and Products,Rural,True,True,Both methods
+2022-09-01,Cereals and Products,Urban,False,True,Rolling only
+2022-09-01,Milk and Products,Rural,False,True,Rolling only
+2022-09-01,Milk and Products,Urban,False,True,Rolling only
+2022-09-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,True,Both methods
+2022-09-01,Spices,Urban,False,True,Rolling only
+2022-10-01,Cereals and Products,Rural,True,True,Both methods
+2022-10-01,Cereals and Products,Urban,False,True,Rolling only
+2022-10-01,Milk and Products,Rural,False,True,Rolling only
+2022-10-01,Milk and Products,Urban,False,True,Rolling only
+2022-10-01,Oils and Fats,Rural,False,True,Rolling only
+2022-10-01,Oils and Fats,Urban,False,True,Rolling only
+2022-10-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,True,Both methods
+2022-10-01,Spices,Rural,False,True,Rolling only
+2022-10-01,Spices,Urban,False,True,Rolling only
+2022-11-01,Cereals and Products,Rural,True,True,Both methods
+2022-11-01,Cereals and Products,Urban,True,True,Both methods
+2022-11-01,Milk and Products,Rural,True,True,Both methods
+2022-11-01,Milk and Products,Urban,False,True,Rolling only
+2022-11-01,Oils and Fats,Rural,False,True,Rolling only
+2022-11-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,True,Both methods
+2022-11-01,Spices,Rural,False,True,Rolling only
+2022-11-01,Spices,Urban,False,True,Rolling only
+2022-12-01,Cereals and Products,Rural,True,True,Both methods
+2022-12-01,Cereals and Products,Urban,True,True,Both methods
+2022-12-01,Milk and Products,Rural,True,True,Both methods
+2022-12-01,Milk and Products,Urban,True,True,Both methods
+2022-12-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,True,Both methods
+2022-12-01,Spices,Rural,False,True,Rolling only
+2022-12-01,Spices,Urban,False,True,Rolling only
+2023-01-01,Cereals and Products,Rural,True,True,Both methods
+2023-01-01,Cereals and Products,Urban,True,True,Both methods
+2023-01-01,Milk and Products,Urban,True,True,Both methods
+2023-01-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,True,Both methods
+2023-01-01,Spices,Rural,False,True,Rolling only
+2023-01-01,Spices,Urban,False,True,Rolling only
+2023-02-01,Cereals and Products,Rural,True,True,Both methods
+2023-02-01,Cereals and Products,Urban,True,True,Both methods
+2023-02-01,Milk and Products,Rural,True,True,Both methods
+2023-02-01,Milk and Products,Urban,True,True,Both methods
+2023-02-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,True,Both methods
+2023-02-01,Spices,Rural,False,True,Rolling only
+2023-02-01,Spices,Urban,False,True,Rolling only
+2023-03-01,Cereals and Products,Rural,True,False,Static only
+2023-03-01,Cereals and Products,Urban,True,False,Static only
+2023-03-01,Meat and Fish,Rural,False,True,Rolling only
+2023-03-01,Milk and Products,Rural,True,True,Both methods
+2023-03-01,Milk and Products,Urban,True,True,Both methods
+2023-03-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,False,Static only
+2023-04-01,Cereals and Products,Rural,True,False,Static only
+2023-04-01,Cereals and Products,Urban,True,False,Static only
+2023-04-01,Meat and Fish,Rural,False,True,Rolling only
+2023-04-01,Milk and Products,Rural,True,False,Static only
+2023-04-01,Milk and Products,Urban,True,True,Both methods
+2023-04-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,False,Static only
+2023-05-01,Cereals and Products,Urban,True,False,Static only
+2023-05-01,Meat and Fish,Rural,False,True,Rolling only
+2023-05-01,Meat and Fish,Urban,False,True,Rolling only
+2023-05-01,Milk and Products,Rural,True,False,Static only
+2023-05-01,Milk and Products,Urban,True,False,Static only
+2023-05-01,"Prepared Meals, Snacks, Sweets etc.",Urban,True,False,Static only
+2023-06-01,Meat and Fish,Urban,False,True,Rolling only
+2023-06-01,Milk and Products,Rural,True,False,Static only
+2023-06-01,Milk and Products,Urban,True,False,Static only
+2023-07-01,Meat and Fish,Rural,False,True,Rolling only
+2023-07-01,Milk and Products,Rural,True,False,Static only
+2023-07-01,Milk and Products,Urban,True,False,Static only
+2023-07-01,Spices,Rural,True,True,Both methods
+2023-07-01,Spices,Urban,False,True,Rolling only
+2023-07-01,Vegetables,Urban,False,True,Rolling only
+2023-08-01,Meat and Fish,Rural,False,True,Rolling only
+2023-08-01,Spices,Rural,True,True,Both methods
+2023-08-01,Spices,Urban,True,True,Both methods
+2023-09-01,Pulses and Products,Urban,False,True,Rolling only
+2023-09-01,Spices,Rural,True,True,Both methods
+2023-09-01,Spices,Urban,True,True,Both methods
+2023-10-01,Pulses and Products,Urban,False,True,Rolling only
+2023-10-01,Spices,Rural,True,True,Both methods
+2023-10-01,Spices,Urban,True,True,Both methods
+2023-11-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2023-11-01,Pulses and Products,Rural,False,True,Rolling only
+2023-11-01,Pulses and Products,Urban,False,True,Rolling only
+2023-11-01,Spices,Rural,True,False,Static only
+2023-11-01,Spices,Urban,True,False,Static only
+2023-12-01,Fruits,Urban,True,False,Static only
+2023-12-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2023-12-01,Pulses and Products,Rural,False,True,Rolling only
+2023-12-01,Pulses and Products,Urban,False,True,Rolling only
+2023-12-01,Spices,Rural,True,False,Static only
+2023-12-01,Spices,Urban,True,False,Static only
+2024-01-01,Fruits,Rural,True,False,Static only
+2024-01-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2024-02-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2024-02-01,Vegetables,Rural,False,True,Rolling only
+2024-02-01,Vegetables,Urban,False,True,Rolling only
+2024-03-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2024-03-01,Vegetables,Rural,False,True,Rolling only
+2024-03-01,Vegetables,Urban,False,True,Rolling only
+2024-04-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2024-04-01,Vegetables,Rural,False,True,Rolling only
+2024-04-01,Vegetables,Urban,False,True,Rolling only
+2024-05-01,"Prepared Meals, Snacks, Sweets etc.",Rural,False,True,Rolling only
+2024-07-01,Spices,Rural,False,True,Rolling only
+2024-08-01,Spices,Rural,False,True,Rolling only
+2024-09-01,Spices,Rural,False,True,Rolling only
+2024-09-01,Spices,Urban,False,True,Rolling only
+2024-10-01,Spices,Rural,False,True,Rolling only
+2024-10-01,Spices,Urban,False,True,Rolling only
+2024-10-01,Vegetables,Rural,True,False,Static only
+2024-11-01,Egg,Urban,False,True,Rolling only
+2024-11-01,Spices,Rural,False,True,Rolling only
+2024-11-01,Spices,Urban,False,True,Rolling only
+2024-12-01,Egg,Urban,False,True,Rolling only
+2024-12-01,Spices,Rural,False,True,Rolling only
+2025-03-01,Fruits,Rural,True,True,Both methods
+2025-05-01,Pulses and Products,Rural,False,True,Rolling only
+2025-06-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2025-06-01,Pulses and Products,Rural,False,True,Rolling only
+2025-06-01,Pulses and Products,Urban,False,True,Rolling only
+2025-07-01,Meat and Fish,Rural,False,True,Rolling only
+2025-07-01,Meat and Fish,Urban,False,True,Rolling only
+2025-07-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2025-07-01,Pulses and Products,Rural,False,True,Rolling only
+2025-07-01,Pulses and Products,Urban,False,True,Rolling only
+2025-07-01,Vegetables,Rural,False,True,Rolling only
+2025-08-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2025-08-01,Pulses and Products,Rural,False,True,Rolling only
+2025-08-01,Pulses and Products,Urban,False,True,Rolling only
+2025-09-01,Non-alcoholic Beverages,Rural,False,True,Rolling only
+2025-09-01,Pulses and Products,Rural,False,True,Rolling only
+2025-09-01,Pulses and Products,Urban,False,True,Rolling only
+2025-10-01,Fruits,Rural,False,True,Rolling only
+2025-10-01,Fruits,Urban,False,True,Rolling only
+2025-10-01,Pulses and Products,Rural,False,True,Rolling only
+2025-10-01,Pulses and Products,Urban,False,True,Rolling only
+2025-11-01,Fruits,Rural,False,True,Rolling only
+2025-11-01,Fruits,Urban,False,True,Rolling only
+2025-11-01,Pulses and Products,Rural,False,True,Rolling only

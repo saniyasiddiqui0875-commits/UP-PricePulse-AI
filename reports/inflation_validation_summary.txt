@@ -1,0 +1,42 @@
+UP PRICEPULSE AI
+INFLATION DATA VALIDATION REPORT
+
+Data Source:
+MoSPI eSankhyiki CPI API
+
+Geographical Coverage:
+Uttar Pradesh
+
+Period:
+January 2015 – December 2025
+
+Sectors:
+Rural and Urban
+
+CPI Group:
+Food and Beverages
+
+Validation Method:
+API-reported year-on-year inflation was compared
+with independently calculated inflation using
+the corresponding CPI index from the same month
+of the previous year.
+
+Formula:
+((Current CPI / Previous Year CPI) - 1) * 100
+
+VALIDATION RESULTS
+
+Comparable observations: 2860
+Mean absolute difference: 0.002489
+Maximum absolute difference: 0.005000
+
+Conclusion:
+The API-reported inflation values closely match
+independently calculated year-on-year inflation.
+The negligible differences are consistent with
+rounding to two decimal places.
+
+The validation supports the reliability of the
+retrieved inflation values. Missing source data
+has not been imputed or fabricated.

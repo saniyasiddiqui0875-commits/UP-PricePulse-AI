@@ -1,0 +1,4 @@
+method_1,method_2,both_detected,method_1_only,method_2_only,neither,agreement_pct
+Static,Rolling,77,55,259,2009,86.92
+Static,Robust,27,105,58,2210,93.21
+Rolling,Robust,81,255,4,2060,89.21

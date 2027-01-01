@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Duplicate raw data
+data/raw/cpi_cfpi_up_2015.json
+data/raw/up_food_cpi_2015.csv
+data/raw/up_food_cpi_2015_raw.json
+data/raw/up_food_cpi_2015_2025_raw.json
+
+# Misplaced screenshot
+data/Screenshot*

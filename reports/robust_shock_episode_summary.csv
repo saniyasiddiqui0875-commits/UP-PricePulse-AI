@@ -1,0 +1,19 @@
+subgroup,sector,episode_count,total_shock_months,average_duration,maximum_duration,average_shock_magnitude
+Cereals and Products,Rural,2,2,1.0,1,3.5712205147380582
+Cereals and Products,Urban,2,3,1.5,2,4.157652721873129
+Egg,Rural,1,3,3.0,3,4.520271405615078
+Egg,Urban,1,1,1.0,1,4.601609226594301
+Fruits,Rural,1,1,1.0,1,3.7177449081803005
+Fruits,Urban,1,2,2.0,2,5.413350482315113
+Meat and Fish,Urban,2,7,3.5,4,4.782092488324684
+Non-alcoholic Beverages,Rural,3,12,4.0,5,6.098644893679776
+Non-alcoholic Beverages,Urban,2,8,4.0,7,6.019172094042558
+Oils and Fats,Rural,3,10,3.3333333333333335,7,7.321125790212071
+Oils and Fats,Urban,3,10,3.3333333333333335,7,8.796377992515636
+"Prepared Meals, Snacks, Sweets etc.",Rural,4,5,1.25,2,3.8537597314595127
+"Prepared Meals, Snacks, Sweets etc.",Urban,1,5,5.0,5,4.796444444444447
+Spices,Rural,3,7,2.3333333333333335,5,4.695363017843241
+Spices,Urban,1,1,1.0,1,3.841166666666666
+Sugar and Confectionery,Rural,1,1,1.0,1,3.6944005201560466
+Vegetables,Rural,2,5,2.5,3,4.058261595646189
+Vegetables,Urban,2,2,1.0,1,3.6728012982160068

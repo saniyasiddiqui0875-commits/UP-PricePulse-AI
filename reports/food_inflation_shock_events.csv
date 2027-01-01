@@ -1,0 +1,159 @@
+baseyear,year,month,state,sector,group,subgroup,index,inflation,status,month_num,date,historical_mean,historical_sd,z_score,shock_type,is_shock
+2012,2015,July,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,83.7,-17.94,F,7,2015-07-01,3.2410483870967743,9.686583531770367,-2.186637664107938,Negative inflation shock,True
+2012,2015,August,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,83.6,-17.8,F,8,2015-08-01,3.2410483870967743,9.686583531770367,-2.172184683906939,Negative inflation shock,True
+2012,2015,October,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,165.8,44.17,F,10,2015-10-01,5.66298387096774,18.12169364201432,2.1249126538457475,Positive inflation shock,True
+2012,2015,October,Uttar Pradesh,Urban,Food and Beverages,Pulses and Products,196.5,67.81,F,10,2015-10-01,6.255645161290321,20.728100530750595,2.969609045816448,Positive inflation shock,True
+2012,2015,November,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,174.0,50.91,F,11,2015-11-01,5.66298387096774,18.12169364201432,2.496842570173966,Positive inflation shock,True
+2012,2015,November,Uttar Pradesh,Urban,Food and Beverages,Pulses and Products,194.9,64.47,F,11,2015-11-01,6.255645161290321,20.728100530750595,2.8084751302873796,Positive inflation shock,True
+2012,2015,December,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,174.5,51.21,F,12,2015-12-01,5.66298387096774,18.12169364201432,2.5133973142241834,Positive inflation shock,True
+2012,2015,December,Uttar Pradesh,Urban,Food and Beverages,Pulses and Products,195.3,64.53,F,12,2015-12-01,6.255645161290321,20.728100530750595,2.811369751524429,Positive inflation shock,True
+2012,2016,January,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,176.9,52.5,F,1,2016-01-01,5.66298387096774,18.12169364201432,2.5845827136401187,Positive inflation shock,True
+2012,2016,January,Uttar Pradesh,Urban,Food and Beverages,Pulses and Products,188.1,54.31,F,1,2016-01-01,6.255645161290321,20.728100530750595,2.318319267480394,Positive inflation shock,True
+2012,2016,February,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,174.7,48.68,F,2,2016-02-01,5.66298387096774,18.12169364201432,2.373785639400683,Positive inflation shock,True
+2012,2016,March,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,172.8,46.07,F,3,2016-03-01,5.66298387096774,18.12169364201432,2.2297593661637913,Positive inflation shock,True
+2012,2016,April,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,174.0,44.04,F,4,2016-04-01,5.66298387096774,18.12169364201432,2.1177389314239865,Positive inflation shock,True
+2012,2016,May,Uttar Pradesh,Rural,Food and Beverages,Pulses and Products,178.6,44.38,F,5,2016-05-01,5.66298387096774,18.12169364201432,2.1365009746809,Positive inflation shock,True
+2012,2016,June,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,109.9,22.66,F,6,2016-06-01,3.2410483870967743,9.686583531770367,2.00472659418177,Positive inflation shock,True
+2012,2016,July,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,111.4,33.09,F,7,2016-07-01,3.2410483870967743,9.686583531770367,3.0814736191561947,Positive inflation shock,True
+2012,2016,August,Uttar Pradesh,Rural,Food and Beverages,Sugar and Confectionery,110.5,21.43,F,8,2016-08-01,2.7445161290322577,7.9888334012895035,2.338950248724884,Positive inflation shock,True
+2012,2016,August,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,112.8,34.93,F,8,2016-08-01,3.2410483870967743,9.686583531770367,3.2714270732264668,Positive inflation shock,True
+2012,2016,September,Uttar Pradesh,Rural,Food and Beverages,Sugar and Confectionery,111.8,24.22,F,9,2016-09-01,2.7445161290322577,7.9888334012895035,2.6881877230662132,Positive inflation shock,True
+2012,2016,September,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,113.1,33.85,F,9,2016-09-01,3.2410483870967743,9.686583531770367,3.1599326545330464,Positive inflation shock,True
+2012,2016,October,Uttar Pradesh,Rural,Food and Beverages,Sugar and Confectionery,112.9,24.61,F,10,2016-10-01,2.7445161290322577,7.9888334012895035,2.7370058646408078,Positive inflation shock,True
+2012,2016,October,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,114.0,29.25,F,10,2016-10-01,3.2410483870967743,9.686583531770367,2.685049019357365,Positive inflation shock,True
+2012,2016,November,Uttar Pradesh,Rural,Food and Beverages,Sugar and Confectionery,112.8,23.14,F,11,2016-11-01,2.7445161290322577,7.9888334012895035,2.5529990233211826,Positive inflation shock,True
+2012,2016,November,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,114.6,27.47,F,11,2016-11-01,3.2410483870967743,9.686583531770367,2.501289699658949,Positive inflation shock,True
+2012,2016,December,Uttar Pradesh,Rural,Food and Beverages,Sugar and Confectionery,112.7,22.37,F,12,2016-12-01,2.7445161290322577,7.9888334012895035,2.456614487391855,Positive inflation shock,True
+2012,2016,December,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,114.0,24.18,F,12,2016-12-01,3.2410483870967743,9.686583531770367,2.161644664935473,Positive inflation shock,True
+2012,2017,January,Uttar Pradesh,Rural,Food and Beverages,Sugar and Confectionery,113.2,19.66,F,1,2017-01-01,2.7445161290322577,7.9888334012895035,2.117390990809416,Positive inflation shock,True
+2012,2017,February,Uttar Pradesh,Rural,Food and Beverages,Sugar and Confectionery,114.1,19.6,F,2,2017-02-01,2.7445161290322577,7.9888334012895035,2.1098805074902485,Positive inflation shock,True
+2012,2017,July,Uttar Pradesh,Urban,Food and Beverages,Pulses and Products,121.7,-37.91,F,7,2017-07-01,6.255645161290321,20.728100530750595,-2.1307135738641176,Negative inflation shock,True
+2012,2018,May,Uttar Pradesh,Urban,Food and Beverages,Sugar and Confectionery,96.8,-18.31,F,5,2018-05-01,3.2410483870967743,9.686583531770367,-2.224834826067721,Negative inflation shock,True
+2012,2018,October,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,148.8,-1.33,F,10,2018-10-01,5.2275,2.9706481800704867,-2.207430702832136,Negative inflation shock,True
+2012,2018,November,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,150.3,-0.73,F,11,2018-11-01,5.2275,2.9706481800704867,-2.0054545805752877,Negative inflation shock,True
+2012,2018,December,Uttar Pradesh,Urban,Food and Beverages,Egg,137.3,-5.05,F,12,2018-12-01,4.445645161290322,4.741541418941458,-2.002649417625505,Negative inflation shock,True
+2012,2019,September,Uttar Pradesh,Rural,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",152.4,0.0,F,9,2019-09-01,5.20725806451613,2.3048737117617106,-2.2592379087598715,Negative inflation shock,True
+2012,2019,October,Uttar Pradesh,Rural,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",153.1,0.07,F,10,2019-10-01,5.20725806451613,2.3048737117617106,-2.228867481242393,Negative inflation shock,True
+2012,2019,December,Uttar Pradesh,Rural,Food and Beverages,Vegetables,220.8,61.17,F,12,2019-12-01,4.286854838709678,20.223261393990118,2.812758241763847,Positive inflation shock,True
+2012,2019,December,Uttar Pradesh,Urban,Food and Beverages,Vegetables,226.2,79.95,F,12,2019-12-01,5.304193548387097,20.164375013115375,3.7018656121531937,Positive inflation shock,True
+2012,2020,January,Uttar Pradesh,Rural,Food and Beverages,Vegetables,203.4,61.69,F,1,2020-01-01,4.286854838709678,20.223261393990118,2.8384712061502206,Positive inflation shock,True
+2012,2020,January,Uttar Pradesh,Urban,Food and Beverages,Vegetables,212.7,77.25,F,1,2020-01-01,5.304193548387097,20.164375013115375,3.5679660988658304,Positive inflation shock,True
+2012,2020,February,Uttar Pradesh,Urban,Food and Beverages,Vegetables,188.0,51.37,F,2,2020-02-01,5.304193548387097,20.164375013115375,2.284514467800298,Positive inflation shock,True
+2012,2020,August,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,180.2,13.83,F,8,2020-08-01,5.2275,2.9706481800704867,2.8958326528575595,Positive inflation shock,True
+2012,2020,September,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,177.3,11.79,F,9,2020-09-01,5.2275,2.9706481800704867,2.209113837184276,Positive inflation shock,True
+2012,2020,October,Uttar Pradesh,Urban,Food and Beverages,Egg,158.4,14.12,F,10,2020-10-01,4.445645161290322,4.741541418941458,2.0403396245918404,Positive inflation shock,True
+2012,2020,October,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,140.1,10.14,F,10,2020-10-01,3.2251612903225806,3.0195034006905948,2.290058261930064,Positive inflation shock,True
+2012,2020,November,Uttar Pradesh,Rural,Food and Beverages,Egg,170.4,17.19,F,11,2020-11-01,4.5835483870967755,4.439921114356054,2.8393413504896485,Positive inflation shock,True
+2012,2020,November,Uttar Pradesh,Urban,Food and Beverages,Egg,168.4,18.26,F,11,2020-11-01,4.445645161290322,4.741541418941458,2.9134734083570892,Positive inflation shock,True
+2012,2020,November,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,181.2,11.85,F,11,2020-11-01,5.2275,2.9706481800704867,2.229311449409961,Positive inflation shock,True
+2012,2020,November,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,141.2,11.01,F,11,2020-11-01,3.2251612903225806,3.0195034006905948,2.5781851108023055,Positive inflation shock,True
+2012,2020,December,Uttar Pradesh,Rural,Food and Beverages,Egg,174.8,16.38,F,12,2020-12-01,4.5835483870967755,4.439921114356054,2.6569056767158634,Positive inflation shock,True
+2012,2020,December,Uttar Pradesh,Urban,Food and Beverages,Egg,173.1,16.64,F,12,2020-12-01,4.445645161290322,4.741541418941458,2.571812362535905,Positive inflation shock,True
+2012,2020,December,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,181.9,12.84,F,12,2020-12-01,5.2275,2.9706481800704867,2.5625720511337606,Positive inflation shock,True
+2012,2020,December,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,143.2,12.31,F,12,2020-12-01,3.2251612903225806,3.0195034006905948,3.0087194826803687,Positive inflation shock,True
+2012,2021,January,Uttar Pradesh,Rural,Food and Beverages,Egg,175.4,15.47,F,1,2021-01-01,4.5835483870967755,4.439921114356054,2.451947080253958,Positive inflation shock,True
+2012,2021,January,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,181.4,12.04,F,1,2021-01-01,5.2275,2.9706481800704867,2.293270554791296,Positive inflation shock,True
+2012,2021,January,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,149.7,15.42,F,1,2021-01-01,3.4625000000000004,4.891797452580511,2.444398018501809,Positive inflation shock,True
+2012,2021,January,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,144.6,12.62,F,1,2021-01-01,3.2251612903225806,3.0195034006905948,3.1113853713589834,Positive inflation shock,True
+2012,2021,February,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,181.3,11.78,F,2,2021-02-01,5.2275,2.9706481800704867,2.205747568479995,Positive inflation shock,True
+2012,2021,February,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,150.4,15.78,F,2,2021-02-01,3.4625000000000004,4.891797452580511,2.5179905994477134,Positive inflation shock,True
+2012,2021,February,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,146.6,14.17,F,2,2021-02-01,3.2251612903225806,3.0195034006905948,3.6247148147520587,Positive inflation shock,True
+2012,2021,June,Uttar Pradesh,Rural,Food and Beverages,Egg,168.3,15.2,F,6,2021-06-01,4.5835483870967755,4.439921114356054,2.391135188996029,Positive inflation shock,True
+2012,2021,June,Uttar Pradesh,Urban,Food and Beverages,Egg,167.7,14.94,F,6,2021-06-01,4.445645161290322,4.741541418941458,2.213279166303798,Positive inflation shock,True
+2012,2021,June,Uttar Pradesh,Rural,Food and Beverages,Fruits,148.0,18.12,F,6,2021-06-01,3.7643548387096777,5.334191482068747,2.691250437774462,Positive inflation shock,True
+2012,2021,June,Uttar Pradesh,Urban,Food and Beverages,Fruits,168.8,28.27,F,6,2021-06-01,4.070967741935484,6.506928317496071,3.718964014556186,Positive inflation shock,True
+2012,2021,June,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,158.6,19.79,F,6,2021-06-01,3.4625000000000004,4.891797452580511,3.337730181650704,Positive inflation shock,True
+2012,2021,June,Uttar Pradesh,Rural,Food and Beverages,Oils and Fats,191.9,43.21,F,6,2021-06-01,5.526048387096774,14.18035603452651,2.657475702383626,Positive inflation shock,True
+2012,2021,June,Uttar Pradesh,Urban,Food and Beverages,Oils and Fats,173.8,28.84,F,6,2021-06-01,5.335322580645161,10.146739669044234,2.316475851949087,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Rural,Food and Beverages,Egg,173.0,18.01,F,7,2021-07-01,4.5835483870967755,4.439921114356054,3.0240293165322454,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Urban,Food and Beverages,Egg,169.9,16.61,F,7,2021-07-01,4.445645161290322,4.741541418941458,2.5654853061318086,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Rural,Food and Beverages,Fruits,155.2,21.16,F,7,2021-07-01,3.7643548387096777,5.334191482068747,3.2611587378831417,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Urban,Food and Beverages,Fruits,173.7,24.43,F,7,2021-07-01,4.070967741935484,6.506928317496071,3.128823811278571,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,159.3,20.5,F,7,2021-07-01,3.4625000000000004,4.891797452580511,3.4828711051829044,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,150.3,11.91,F,7,2021-07-01,3.2251612903225806,3.0195034006905948,2.876247368256349,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Rural,Food and Beverages,Oils and Fats,189.2,36.41,F,7,2021-07-01,5.526048387096774,14.18035603452651,2.177939082608828,Positive inflation shock,True
+2012,2021,July,Uttar Pradesh,Urban,Food and Beverages,Oils and Fats,172.2,27.08,F,7,2021-07-01,5.335322580645161,10.146739669044234,2.143021120931455,Positive inflation shock,True
+2012,2021,August,Uttar Pradesh,Rural,Food and Beverages,Egg,172.2,17.46,F,8,2021-08-01,4.5835483870967755,4.439921114356054,2.9001532417475766,Positive inflation shock,True
+2012,2021,August,Uttar Pradesh,Urban,Food and Beverages,Egg,168.6,14.23,F,8,2021-08-01,4.445645161290322,4.741541418941458,2.0635388314068592,Positive inflation shock,True
+2012,2021,August,Uttar Pradesh,Urban,Food and Beverages,Fruits,165.9,19.35,F,8,2021-08-01,4.070967741935484,6.506928317496071,2.34811750069256,Positive inflation shock,True
+2012,2021,August,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,160.3,20.07,F,8,2021-08-01,3.4625000000000004,4.891797452580511,3.394968855719741,Positive inflation shock,True
+2012,2021,August,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,151.1,11.76,F,8,2021-08-01,3.2251612903225806,3.0195034006905948,2.8265703253473418,Positive inflation shock,True
+2012,2021,August,Uttar Pradesh,Rural,Food and Beverages,Oils and Fats,192.7,38.14,F,8,2021-08-01,5.526048387096774,14.18035603452651,2.2999388402868286,Positive inflation shock,True
+2012,2021,August,Uttar Pradesh,Urban,Food and Beverages,Oils and Fats,174.2,27.34,F,8,2021-08-01,5.335322580645161,10.146739669044234,2.1686451152863326,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Rural,Food and Beverages,Egg,173.3,15.15,F,9,2021-09-01,4.5835483870967755,4.439921114356054,2.379873727651969,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Urban,Food and Beverages,Egg,170.9,15.63,F,9,2021-09-01,4.445645161290322,4.741541418941458,2.3588014635980064,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Rural,Food and Beverages,Meat and Fish,203.1,14.81,F,9,2021-09-01,5.115967741935484,4.012703996659187,2.4158353733879627,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Urban,Food and Beverages,Meat and Fish,197.6,11.45,F,9,2021-09-01,5.2275,2.9706481800704867,2.0946607012387286,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,161.6,19.53,F,9,2021-09-01,3.4625000000000004,4.891797452580511,3.2845799843008847,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Urban,Food and Beverages,Non-alcoholic Beverages,151.8,11.62,F,9,2021-09-01,3.2251612903225806,3.0195034006905948,2.780205085298935,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Rural,Food and Beverages,Oils and Fats,200.8,41.21,F,9,2021-09-01,5.526048387096774,14.18035603452651,2.516435520096921,Positive inflation shock,True
+2012,2021,September,Uttar Pradesh,Urban,Food and Beverages,Oils and Fats,181.0,32.21,F,9,2021-09-01,5.335322580645161,10.146739669044234,2.648602240318075,Positive inflation shock,True
+2012,2021,October,Uttar Pradesh,Rural,Food and Beverages,Meat and Fish,202.3,14.16,F,10,2021-10-01,5.115967741935484,4.012703996659187,2.253849839308906,Positive inflation shock,True
+2012,2021,October,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,162.6,17.57,F,10,2021-10-01,3.4625000000000004,4.891797452580511,2.883909265817627,Positive inflation shock,True
+2012,2021,October,Uttar Pradesh,Rural,Food and Beverages,Oils and Fats,208.9,44.57,F,10,2021-10-01,5.526048387096774,14.18035603452651,2.753383026338586,Positive inflation shock,True
+2012,2021,October,Uttar Pradesh,Urban,Food and Beverages,Oils and Fats,185.1,32.88,F,10,2021-10-01,5.335322580645161,10.146739669044234,2.7146333026941054,Positive inflation shock,True
+2012,2021,November,Uttar Pradesh,Rural,Food and Beverages,Meat and Fish,202.6,13.25,F,11,2021-11-01,5.115967741935484,4.012703996659187,2.0270700915982283,Positive inflation shock,True
+2012,2021,November,Uttar Pradesh,Rural,Food and Beverages,Non-alcoholic Beverages,162.9,14.88,F,11,2021-11-01,3.4625000000000004,4.891797452580511,2.334009147082953,Positive inflation shock,True
+2012,2021,November,Uttar Pradesh,Rural,Food and Beverages,Oils and Fats,212.0,40.58,F,11,2021-11-01,5.526048387096774,14.18035603452651,2.472007862676609,Positive inflation shock,True
+2012,2021,November,Uttar Pradesh,Urban,Food and Beverages,Oils and Fats,186.0,30.71,F,11,2021-11-01,5.335322580645161,10.146739669044234,2.500771503655321,Positive inflation shock,True
+2012,2021,December,Uttar Pradesh,Rural,Food and Beverages,Oils and Fats,210.7,35.76,F,12,2021-12-01,5.526048387096774,14.18035603452651,2.132101023365649,Positive inflation shock,True
+2012,2021,December,Uttar Pradesh,Urban,Food and Beverages,Oils and Fats,182.6,26.63,F,12,2021-12-01,5.335322580645161,10.146739669044234,2.0986718999326293,Positive inflation shock,True
+2012,2022,January,Uttar Pradesh,Rural,Food and Beverages,Meat and Fish,202.7,13.18,F,1,2022-01-01,5.115967741935484,4.012703996659187,2.0096254956204835,Positive inflation shock,True
+2012,2022,February,Uttar Pradesh,Rural,Food and Beverages,Meat and Fish,201.3,13.99,F,2,2022-02-01,5.115967741935484,4.012703996659187,2.2114843919343845,Positive inflation shock,True
+2012,2022,March,Uttar Pradesh,Rural,Food and Beverages,Meat and Fish,207.4,14.71,F,3,2022-03-01,5.115967741935484,4.012703996659187,2.3909145219911845,Positive inflation shock,True
+2012,2022,August,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",178.9,9.22,F,8,2022-08-01,4.811935483870967,2.0715230159377724,2.1279341248996526,Positive inflation shock,True
+2012,2022,September,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,170.1,18.13,F,9,2022-09-01,5.39741935483871,6.247803629812282,2.0379290706906943,Positive inflation shock,True
+2012,2022,September,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",180.5,10.06,F,9,2022-09-01,4.811935483870967,2.0715230159377724,2.5334328780089606,Positive inflation shock,True
+2012,2022,October,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,172.6,18.06,F,10,2022-10-01,5.39741935483871,6.247803629812282,2.026725133411682,Positive inflation shock,True
+2012,2022,October,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",181.6,10.26,F,10,2022-10-01,4.811935483870967,2.0715230159377724,2.6299802001778434,Positive inflation shock,True
+2012,2022,November,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,175.8,19.59,F,11,2022-11-01,5.39741935483871,6.247803629812282,2.271611191081515,Positive inflation shock,True
+2012,2022,November,Uttar Pradesh,Urban,Food and Beverages,Cereals and Products,175.4,16.08,F,11,2022-11-01,4.892096774193548,5.249251634496666,2.131332998456879,Positive inflation shock,True
+2012,2022,November,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,175.0,9.44,F,11,2022-11-01,4.542177419354839,2.408266441409526,2.0337544452841065,Positive inflation shock,True
+2012,2022,November,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",183.3,10.42,F,11,2022-11-01,4.811935483870967,2.0715230159377724,2.7072180579129497,Positive inflation shock,True
+2012,2022,December,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,179.5,21.78,F,12,2022-12-01,5.39741935483871,6.247803629812282,2.6221343716677463,Positive inflation shock,True
+2012,2022,December,Uttar Pradesh,Urban,Food and Beverages,Cereals and Products,179.2,18.44,F,12,2022-12-01,4.892096774193548,5.249251634496666,2.580920894851618,Positive inflation shock,True
+2012,2022,December,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,175.8,9.74,F,12,2022-12-01,4.542177419354839,2.408266441409526,2.158325379314319,Positive inflation shock,True
+2012,2022,December,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,172.7,10.21,F,12,2022-12-01,4.088870967741935,2.8196759917874377,2.1708625565796957,Positive inflation shock,True
+2012,2022,December,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",184.5,10.48,F,12,2022-12-01,4.811935483870967,2.0715230159377724,2.736182254563615,Positive inflation shock,True
+2012,2023,January,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,189.9,28.48,F,1,2023-01-01,5.39741935483871,6.247803629812282,3.694511225516033,Positive inflation shock,True
+2012,2023,January,Uttar Pradesh,Urban,Food and Beverages,Cereals and Products,186.5,22.86,F,1,2023-01-01,4.892096774193548,5.249251634496666,3.422945683862103,Positive inflation shock,True
+2012,2023,January,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,174.8,10.84,F,1,2023-01-01,4.088870967741935,2.8196759917874377,2.3942924832219523,Positive inflation shock,True
+2012,2023,January,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",186.5,11.14,F,1,2023-01-01,4.811935483870967,2.0715230159377724,3.0547884177209284,Positive inflation shock,True
+2012,2023,February,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,190.2,27.65,F,2,2023-02-01,5.39741935483871,6.247803629812282,3.561664540636319,Positive inflation shock,True
+2012,2023,February,Uttar Pradesh,Urban,Food and Beverages,Cereals and Products,188.2,23.17,F,2,2023-02-01,4.892096774193548,5.249251634496666,3.4820017211003953,Positive inflation shock,True
+2012,2023,February,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,179.4,11.22,F,2,2023-02-01,4.542177419354839,2.408266441409526,2.7728753205300327,Positive inflation shock,True
+2012,2023,February,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,178.6,14.41,F,2,2023-02-01,4.088870967741935,2.8196759917874377,3.660395400861408,Positive inflation shock,True
+2012,2023,February,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",187.3,11.42,F,2,2023-02-01,4.811935483870967,2.0715230159377724,3.189954668757364,Positive inflation shock,True
+2012,2023,March,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,185.6,22.19,F,3,2023-03-01,5.39741935483871,6.247803629812282,2.6877574328733878,Positive inflation shock,True
+2012,2023,March,Uttar Pradesh,Urban,Food and Beverages,Cereals and Products,186.2,20.83,F,3,2023-03-01,4.892096774193548,5.249251634496666,3.0362238916242554,Positive inflation shock,True
+2012,2023,March,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,180.4,11.02,F,3,2023-03-01,4.542177419354839,2.408266441409526,2.6898280311765577,Positive inflation shock,True
+2012,2023,March,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,180.1,13.2,F,3,2023-03-01,4.088870967741935,2.8196759917874377,3.23126808143739,Positive inflation shock,True
+2012,2023,March,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",188.1,10.84,F,3,2023-03-01,4.811935483870967,2.0715230159377724,2.9099674344676036,Positive inflation shock,True
+2012,2023,April,Uttar Pradesh,Rural,Food and Beverages,Cereals and Products,182.7,18.87,F,4,2023-04-01,5.39741935483871,6.247803629812282,2.156370693354535,Positive inflation shock,True
+2012,2023,April,Uttar Pradesh,Urban,Food and Beverages,Cereals and Products,184.2,18.38,F,4,2023-04-01,4.892096774193548,5.249251634496666,2.569490694095819,Positive inflation shock,True
+2012,2023,April,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,181.4,10.54,F,4,2023-04-01,4.542177419354839,2.408266441409526,2.490514536728218,Positive inflation shock,True
+2012,2023,April,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,180.4,12.82,F,4,2023-04-01,4.088870967741935,2.8196759917874377,3.0965008240976166,Positive inflation shock,True
+2012,2023,April,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",188.6,10.16,F,4,2023-04-01,4.811935483870967,2.0715230159377724,2.581706539093402,Positive inflation shock,True
+2012,2023,May,Uttar Pradesh,Urban,Food and Beverages,Cereals and Products,183.1,15.89,F,5,2023-05-01,4.892096774193548,5.249251634496666,2.0951373627301844,Positive inflation shock,True
+2012,2023,May,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,183.4,10.95,F,5,2023-05-01,4.542177419354839,2.408266441409526,2.6607614799028414,Positive inflation shock,True
+2012,2023,May,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,181.2,11.23,F,5,2023-05-01,4.088870967741935,2.8196759917874377,2.5326062473338258,Positive inflation shock,True
+2012,2023,May,Uttar Pradesh,Urban,Food and Beverages,"Prepared Meals, Snacks, Sweets etc.",189.0,9.12,F,5,2023-05-01,4.811935483870967,2.0715230159377724,2.0796604638152107,Positive inflation shock,True
+2012,2023,June,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,184.3,10.62,F,6,2023-06-01,4.542177419354839,2.408266441409526,2.523733452469608,Positive inflation shock,True
+2012,2023,June,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,181.6,10.33,F,6,2023-06-01,4.088870967741935,2.8196759917874377,2.2134206378448873,Positive inflation shock,True
+2012,2023,July,Uttar Pradesh,Rural,Food and Beverages,Milk and Products,184.5,10.08,F,7,2023-07-01,4.542177419354839,2.408266441409526,2.2995057712152263,Positive inflation shock,True
+2012,2023,July,Uttar Pradesh,Urban,Food and Beverages,Milk and Products,182.4,10.41,F,7,2023-07-01,4.088870967741935,2.8196759917874377,2.241792692021682,Positive inflation shock,True
+2012,2023,July,Uttar Pradesh,Rural,Food and Beverages,Spices,232.6,22.29,F,7,2023-07-01,6.363467741935484,7.806808061214389,2.040082468171641,Positive inflation shock,True
+2012,2023,August,Uttar Pradesh,Rural,Food and Beverages,Spices,241.7,25.69,F,8,2023-08-01,6.363467741935484,7.806808061214389,2.475599772214481,Positive inflation shock,True
+2012,2023,August,Uttar Pradesh,Urban,Food and Beverages,Spices,231.3,26.19,F,8,2023-08-01,5.6628225806451615,8.312105146607955,2.4695521841096624,Positive inflation shock,True
+2012,2023,September,Uttar Pradesh,Rural,Food and Beverages,Spices,246.4,26.1,F,9,2023-09-01,6.363467741935484,7.806808061214389,2.528118035349059,Positive inflation shock,True
+2012,2023,September,Uttar Pradesh,Urban,Food and Beverages,Spices,238.5,27.06,F,9,2023-09-01,5.6628225806451615,8.312105146607955,2.574218810031139,Positive inflation shock,True
+2012,2023,October,Uttar Pradesh,Rural,Food and Beverages,Spices,249.2,25.99,F,10,2023-10-01,6.363467741935484,7.806808061214389,2.5140277696300255,Positive inflation shock,True
+2012,2023,October,Uttar Pradesh,Urban,Food and Beverages,Spices,240.5,27.32,F,10,2023-10-01,5.6628225806451615,8.312105146607955,2.605498491341006,Positive inflation shock,True
+2012,2023,November,Uttar Pradesh,Rural,Food and Beverages,Spices,250.3,24.96,F,11,2023-11-01,6.363467741935484,7.806808061214389,2.382091645169989,Positive inflation shock,True
+2012,2023,November,Uttar Pradesh,Urban,Food and Beverages,Spices,241.5,26.44,F,11,2023-11-01,5.6628225806451615,8.312105146607955,2.4996288007537646,Positive inflation shock,True
+2012,2023,December,Uttar Pradesh,Urban,Food and Beverages,Fruits,167.6,17.2,F,12,2023-12-01,4.070967741935484,6.506928317496071,2.017700459794937,Positive inflation shock,True
+2012,2023,December,Uttar Pradesh,Rural,Food and Beverages,Spices,250.5,23.83,F,12,2023-12-01,6.363467741935484,7.806808061214389,2.237346188238104,Positive inflation shock,True
+2012,2023,December,Uttar Pradesh,Urban,Food and Beverages,Spices,239.9,25.54,F,12,2023-12-01,5.6628225806451615,8.312105146607955,2.391352980834995,Positive inflation shock,True
+2012,2024,January,Uttar Pradesh,Rural,Food and Beverages,Fruits,166.0,15.68,F,1,2024-01-01,3.7643548387096777,5.334191482068747,2.233824039003021,Positive inflation shock,True
+2012,2024,October,Uttar Pradesh,Rural,Food and Beverages,Vegetables,296.0,46.75,F,10,2024-10-01,4.286854838709678,20.223261393990118,2.0997179601263216,Positive inflation shock,True
+2012,2025,March,Uttar Pradesh,Rural,Food and Beverages,Fruits,192.2,15.02,F,3,2025-03-01,3.7643548387096777,5.334191482068747,2.1100939475320577,Positive inflation shock,True

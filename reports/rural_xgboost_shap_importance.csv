@@ -1,0 +1,14 @@
+feature,mean_absolute_shap
+lag_1,2.714965
+rolling_mean_3,0.38163528
+lag_12,0.28947413
+rolling_std_12,0.23972008
+lag_6,0.17559075
+rolling_std_6,0.1330327
+rolling_mean_12,0.110044986
+rolling_std_3,0.10281059
+lag_2,0.09790574
+month,0.06954433
+rolling_mean_6,0.06696839
+lag_3,0.01642125
+quarter,0.0058074356

@@ -1,0 +1,6 @@
+sector,start_date,end_date,duration_months,total_shock_events,average_affected_subgroups,maximum_affected_subgroups
+Rural,2020-01-01,2020-01-01,1,3,3.0,3
+Urban,2020-08-01,2020-08-01,1,3,3.0,3
+Urban,2020-11-01,2020-11-01,1,3,3.0,3
+Rural,2021-06-01,2021-06-01,1,3,3.0,3
+Urban,2021-06-01,2021-06-01,1,3,3.0,3

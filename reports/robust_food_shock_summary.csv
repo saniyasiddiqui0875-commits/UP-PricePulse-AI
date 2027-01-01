@@ -1,0 +1,25 @@
+subgroup,sector,evaluated_months,mad_based_months,iqr_fallback_months,positive_shocks,negative_shocks,total_shocks,shock_frequency_pct
+Cereals and Products,Rural,100,57,43,1,1,2,2.0
+Cereals and Products,Urban,100,57,43,2,1,3,3.0
+Egg,Rural,100,57,43,0,3,3,3.0
+Egg,Urban,100,57,43,1,0,1,1.0
+Fruits,Rural,100,57,43,1,0,1,1.0
+Fruits,Urban,100,57,43,2,0,2,2.0
+Meat and Fish,Rural,100,57,43,0,0,0,0.0
+Meat and Fish,Urban,100,57,43,0,7,7,7.000000000000001
+Milk and Products,Rural,100,57,43,0,0,0,0.0
+Milk and Products,Urban,100,57,43,0,0,0,0.0
+Non-alcoholic Beverages,Rural,100,57,43,7,5,12,12.0
+Non-alcoholic Beverages,Urban,100,57,43,8,0,8,8.0
+Oils and Fats,Rural,100,57,43,10,0,10,10.0
+Oils and Fats,Urban,100,57,43,10,0,10,10.0
+"Prepared Meals, Snacks, Sweets etc.",Rural,100,57,43,1,4,5,5.0
+"Prepared Meals, Snacks, Sweets etc.",Urban,100,57,43,5,0,5,5.0
+Pulses and Products,Rural,100,57,43,0,0,0,0.0
+Pulses and Products,Urban,100,57,43,0,0,0,0.0
+Spices,Rural,100,57,43,6,1,7,7.000000000000001
+Spices,Urban,100,57,43,1,0,1,1.0
+Sugar and Confectionery,Rural,100,57,43,1,0,1,1.0
+Sugar and Confectionery,Urban,100,57,43,0,0,0,0.0
+Vegetables,Rural,100,57,43,5,0,5,5.0
+Vegetables,Urban,100,57,43,2,0,2,2.0

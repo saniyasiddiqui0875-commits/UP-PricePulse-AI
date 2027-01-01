@@ -1,0 +1,13 @@
+subgroup,static_shocks,rolling_shocks,detected_by_both,static_only,rolling_only
+Cereals and Products,15,30,10,5,20
+Egg,15,21,6,9,15
+Fruits,8,13,5,3,8
+Meat and Fish,15,30,6,9,24
+Milk and Products,16,24,9,7,15
+Non-alcoholic Beverages,16,34,11,5,23
+Oils and Fats,14,31,10,4,21
+"Prepared Meals, Snacks, Sweets etc.",12,39,9,3,30
+Pulses and Products,13,29,0,13,29
+Spices,11,59,7,4,52
+Sugar and Confectionery,17,2,0,17,2
+Vegetables,6,24,4,2,20
