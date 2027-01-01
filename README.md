@@ -2,6 +2,16 @@
 
 ![UP PricePulse AI Dashboard](https://raw.githubusercontent.com/saniyasiddiqui0875-commits/UP-PricePulse-AI/main/assets/dashboard_overview.png)
 
+## Key Project Highlights
+
+- 11 years of monthly food inflation analysis (2015–2025).
+- Rural–urban comparative economic analysis.
+- Five forecasting approaches, including SARIMA, XGBoost and LSTM.
+- Robust food inflation shock detection.
+- SHAP-based model explainability.
+- Seven-page interactive Streamlit dashboard.
+- Econometric and machine learning integration.
+
 ### An Intelligent Food Price Volatility, Forecasting and Economic Risk Assessment System for Uttar Pradesh
 
 **Research | Econometrics | Machine Learning | Economic Analytics | Interactive Dashboard**
