@@ -2,6 +2,12 @@
 
 ![UP PricePulse AI Dashboard](https://raw.githubusercontent.com/saniyasiddiqui0875-commits/UP-PricePulse-AI/main/assets/dashboard_overview.png)
 
+### An Intelligent Food Price Volatility, Forecasting and Economic Risk Assessment System for Uttar Pradesh
+
+**Research | Econometrics | Machine Learning | Economic Analytics | Interactive Dashboard**
+
+---
+
 ## Key Project Highlights
 
 - 11 years of monthly food inflation analysis (2015–2025).
@@ -10,13 +16,7 @@
 - Robust food inflation shock detection.
 - SHAP-based model explainability.
 - Seven-page interactive Streamlit dashboard.
-- Econometric and machine learning integration.
-
-### An Intelligent Food Price Volatility, Forecasting and Economic Risk Assessment System for Uttar Pradesh
-
-**Research | Econometrics | Machine Learning | Economic Analytics | Interactive Dashboard**
-
----
+- Integration of econometric and machine learning techniques.
 
 ## Project Overview
 
@@ -50,9 +50,9 @@ This project investigates:
 | Indicator | CPI Food and Beverages |
 | Sectors | Rural and Urban |
 | Food subgroups | 13 |
-| Raw observations | 3,302 |
+| Cleaned observations | 3,302 |
 
-### Data considerations
+### Data Considerations
 
 - The main historical analysis uses the CPI series with base year 2012.
 - March–July 2020 observations are unavailable in the extracted dataset.
@@ -91,8 +91,8 @@ The project evaluates:
 
 The forecasting evaluation uses a chronological holdout period:
 
-- Training: January 2015 – September 2023
-- Testing: October 2023 – December 2025
+- **Training:** January 2015 – September 2023
+- **Testing:** October 2023 – December 2025
 
 Performance metrics include:
 
@@ -130,29 +130,29 @@ The Streamlit dashboard contains seven analytical sections:
 
 ## Selected Empirical Findings
 
-### Forecasting performance
+### Forecasting Performance
 
 The best-performing models on the current holdout sample are:
 
-| Sector | Best model | MAE | RMSE |
+| Sector | Best Model | MAE | RMSE |
 |---|---|---:|---:|
 | Rural | Original XGBoost | 3.1810 | 3.9337 |
 | Urban | Original SARIMA | 3.7941 | 5.0283 |
 
 These findings describe performance on the selected holdout period and should not be interpreted as proof of universal model superiority.
 
-### Inflation volatility
+### Inflation Volatility
 
 The average of subgroup-level inflation standard deviations is:
 
-| Sector | Average subgroup inflation SD |
+| Sector | Average Subgroup Inflation SD |
 |---|---:|
 | Rural | 7.8673 |
 | Urban | 7.7285 |
 
 Vegetables and pulses display particularly high volatility.
 
-### Robust shock detection
+### Robust Shock Detection
 
 Using a rolling modified Z-score threshold of ±3.5:
 
@@ -164,7 +164,7 @@ Using a rolling modified Z-score threshold of ±3.5:
 
 These are exploratory statistical classifications, not independently verified causal economic shocks.
 
-### Model explainability
+### Model Explainability
 
 SHAP analysis indicates that the one-month lag (`lag_1`) is the most influential feature in both rural and urban XGBoost models.
 
@@ -175,7 +175,7 @@ SHAP values indicate model attribution, not causality.
 | Area | Tools |
 |---|---|
 | Programming | Python |
-| Data processing | Pandas, NumPy |
+| Data Processing | Pandas, NumPy |
 | Visualisation | Matplotlib, Plotly |
 | Econometrics | Statsmodels, ARCH |
 | Machine Learning | Scikit-learn, XGBoost |
@@ -183,7 +183,7 @@ SHAP values indicate model attribution, not causality.
 | Explainable AI | SHAP |
 | Dashboard | Streamlit |
 | Development | Visual Studio Code |
-| Version control | Git and GitHub |
+| Version Control | Git and GitHub |
 
 ## Project Structure
 
@@ -199,7 +199,6 @@ UP-PricePulse-AI/
 │   └── external/
 │
 ├── notebooks/
-│
 ├── reports/
 │
 ├── src/
@@ -213,40 +212,38 @@ UP-PricePulse-AI/
 │   └── utils/
 │
 ├── tests/
-│
 ├── requirements.txt
-│
 └── README.md
 ```
 
 ## Installation and Execution
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/saniyasiddiqui0875-commits/UP-PricePulse-AI.git
 cd UP-PricePulse-AI
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the environment on Windows
+### 3. Activate the Environment on Windows
 
 ```bash
 .venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the dashboard
+### 5. Run the Dashboard
 
 ```bash
 python -m streamlit run app/dashboard.py
@@ -283,11 +280,27 @@ It combines applied economic research, econometric modelling, machine learning a
 
 ## Author
 
-**Research Scholar – Economics**  
+**Saniya Siddiqui**  
+Research Scholar – Economics  
 University of Lucknow, Lucknow, India
 
 **Research Interests:**  
 Econometrics, Inflation Dynamics, Monetary Economics, Food Price Volatility, Machine Learning and Economic Forecasting.
+
+---
+
+## Copyright and Usage
+
+© 2027 Saniya Siddiqui. All rights reserved.
+
+This repository is publicly available for viewing and academic reference.
+
+- Viewing the source code is permitted.
+- Running the project for personal and academic learning is permitted with attribution.
+- Modification, redistribution, or commercial use of the source code requires prior written permission from the author.
+- This project must not be presented as another person's original work.
+
+The author retains copyright over the original project and its source code.
 
 ---
 
